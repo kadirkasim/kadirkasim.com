@@ -26,7 +26,7 @@ export type WoDueDoc = {
   sections: WoDueSection[];
 };
 
-export type WoDuePage = "landing" | "privacy" | "support";
+export type WoDuePage = "landing" | "privacy" | "support" | "delete-account";
 
 function file(locale: Locale, page: WoDuePage) {
   const rel = path.join("wodue", `${page}.md`);

@@ -166,7 +166,7 @@ export function WoDuePrivacy({ doc, email, locale }: { doc: WoDueDoc; email: str
   );
 }
 
-export function WoDueSupport({ doc, email, locale }: { doc: WoDueDoc; email: string; locale: Locale }) {
+export function WoDueSupport({ doc, email, locale, privacyHref = `${wodueBasePath}/privacy` }: { doc: WoDueDoc; email: string; locale: Locale; privacyHref?: string }) {
   const ui = getUi(locale);
   return (
     <WoDueDocShell title={doc.title} eyebrow={ui.support}>
@@ -179,7 +179,7 @@ export function WoDueSupport({ doc, email, locale }: { doc: WoDueDoc; email: str
         {doc.notice ? <p className="rounded-2xl border border-line px-5 py-4 text-ink">{doc.notice}</p> : null}
         <DocSections doc={doc} email={email} />
         <p>
-          <Link href={`${wodueBasePath}/privacy`} className="text-link">
+          <Link href={privacyHref} className="text-link">
             {ui.privacyPolicy}
           </Link>
         </p>
