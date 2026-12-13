@@ -32,9 +32,5 @@ sections:
   - title: Deleting your account
     paragraphs:
       - >-
-        Go to Ayarlar › Hesabım › Hesabı sil (Settings › My Account › Delete account) in the game. Deletion cannot be undone. The privacy policy explains what is removed and what can remain.
-  - title: Ads
-    paragraphs:
-      - >-
-        This beta version of WoDue does not show ads.
+        Go to Profil › Hesabım › Hesabı sil (Profile › My Account › Delete account) in the game. Deletion cannot be undone. The privacy policy explains what is removed and what can remain.
 ---

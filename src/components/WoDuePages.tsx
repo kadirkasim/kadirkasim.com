@@ -16,7 +16,7 @@ function Back({ href, label }: { href: string; label: string }) {
   );
 }
 
-function Rich({ text, email }: { text: string; email: string }) {
+export function Rich({ text, email }: { text: string; email: string }) {
   const parts = text.split("{email}");
   return (
     <>
@@ -34,7 +34,7 @@ function Rich({ text, email }: { text: string; email: string }) {
   );
 }
 
-function SectionBody({ section, email }: { section: WoDueSection; email: string }) {
+export function SectionBody({ section, email }: { section: WoDueSection; email: string }) {
   return (
     <>
       {section.paragraphs.map((p) => (

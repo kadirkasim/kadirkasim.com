@@ -16,12 +16,16 @@ export function LanguageSwitcher({ locale, label }: Props) {
   const setLocale = (next: Locale) => {
     if (next === locale || pending) return;
     startTransition(async () => {
-      await fetch("/api/locale", {
+      const response = await fetch("/api/locale", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ locale: next, redirect: pathname }),
       });
-      window.location.reload();
+      if (response.ok) {
+        const target = new URL(window.location.href);
+        target.searchParams.delete("lang");
+        window.location.assign(target.href);
+      }
     });
   };
 

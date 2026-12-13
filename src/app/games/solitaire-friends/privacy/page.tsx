@@ -1,28 +1,18 @@
-import type { Metadata } from "next";
-import { PrivacyPage } from "@/components/ProductPages";
-import { getProduct } from "@/lib/content";
-import { getLocale } from "@/lib/locale";
 import { pageMetadata } from "@/lib/seo";
-import { getUi } from "@/lib/ui";
+import { getLocale } from "@/lib/locale";
+import { labels } from "@/sites/shared/labels";
+import Document from "@/sites/solitaire-friends/Document";
 
-export async function generateMetadata(): Promise<Metadata> {
+export async function generateMetadata() {
   const locale = await getLocale();
-  const product = getProduct("solitaire-friends", locale);
-  const ui = getUi(locale);
-  const description =
-    locale === "tr"
-      ? `${product.title} gizlilik politikası. İlerleme cihazınızda kalır. Sürüm 2.1 reklam içerir.`
-      : `Privacy policy for ${product.title}. Progress stays on your device. Version 2.1 includes ads.`;
-
+  const title = labels(locale)["/privacy"] + " · Solitaire Friends 2026";
   return pageMetadata({
-    title: `${ui.privacy} — ${product.title}`,
-    description,
+    title,
+    description: title + " · iOS 2.2",
     path: "/games/solitaire-friends/privacy",
     image: "/games/solitaire-friends/opengraph-image",
   });
 }
-
-export default async function SolitairePrivacy() {
-  const locale = await getLocale();
-  return <PrivacyPage product={getProduct("solitaire-friends", locale)} locale={locale} />;
+export default function Page() {
+  return <Document section="privacy" legacy />;
 }

@@ -220,6 +220,7 @@ export function SupportPage({
           <Link href={`${base}/privacy`} className="text-link">
             {ui.privacyPolicy}
           </Link>
+          {product.slug === "solitaire-friends" && <> · <Link href={base+"/terms"} className="text-link">{locale==="tr"?"Kullanım Koşulları":"Terms of Use"}</Link></>}
         </p>
       </div>
     </DocShell>

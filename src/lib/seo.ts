@@ -11,6 +11,7 @@ export const indexedPaths = [
   "/games/solitaire-friends",
   "/games/solitaire-friends/support",
   "/games/solitaire-friends/privacy",
+  "/games/solitaire-friends/terms",
   "/wodue",
   "/wodue/support",
   "/wodue/privacy",
@@ -58,9 +59,9 @@ export function pageMetadata({
         en: canonical,
       },
     },
-    robots: index
+    robots: index && process.env.WEB_STAGE === "production"
       ? { index: true, follow: true }
-      : { index: false, follow: true },
+      : { index: false, follow: false },
     openGraph: {
       type: "website",
       locale: "en_US",

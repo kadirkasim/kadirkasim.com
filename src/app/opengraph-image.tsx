@@ -1,10 +1,12 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { currentSite } from "@/sites/request";
+import { products } from "@/sites/registry";
 import { ImageResponse } from "next/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Kadir Kasim";
+export const dynamic = "force-dynamic";
 
 async function markDataUrl() {
   const file = await readFile(
@@ -14,6 +16,39 @@ async function markDataUrl() {
 }
 
 export default async function OpenGraphImage() {
+  const { site } = await currentSite();
+  if (site !== "kadirkasim") {
+    const product = products[site];
+    const bytes = await readFile(path.join(process.cwd(), "public", product.icon));
+    return new ImageResponse(
+      (
+        <div
+          style={{
+            display: "flex",
+            height: "100%",
+            width: "100%",
+            alignItems: "center",
+            padding: 80,
+            background: product.color,
+            color: "white",
+          }}
+        >
+          <img
+            src={"data:image/png;base64," + bytes.toString("base64")}
+            width="230"
+            height="230"
+            alt=""
+            style={{ borderRadius: 50 }}
+          />
+          <div style={{ display: "flex", flexDirection: "column", paddingLeft: 56 }}>
+            <span style={{ fontSize: 76 }}>{product.name}</span>
+            <span style={{ fontSize: 31, marginTop: 18 }}>{product.host}</span>
+          </div>
+        </div>
+      ),
+      { ...size },
+    );
+  }
   const mark = await markDataUrl();
 
   return new ImageResponse(

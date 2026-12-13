@@ -1,13 +1,14 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl } from "@/lib/seo";
+import { currentSite } from "@/sites/request";
+import { publicOrigin } from "@/sites/registry";
 
-export default function robots(): MetadataRoute.Robots {
+export const dynamic = "force-dynamic";
+export default async function robots(): Promise<MetadataRoute.Robots> {
+  const { site, index } = await currentSite();
+  const origin = publicOrigin(site);
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-    },
-    sitemap: absoluteUrl("/sitemap.xml"),
-    host: "kadirkasim.com",
+    rules: index ? { userAgent: "*", allow: "/" } : { userAgent: "*", disallow: "/" },
+    sitemap: origin + "/sitemap.xml",
+    host: new URL(origin).host,
   };
 }

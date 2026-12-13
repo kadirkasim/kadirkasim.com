@@ -13,7 +13,7 @@
   - Privacy: https://kadirkasim.com/apps/kanvra/privacy
   - App Store: https://apps.apple.com/us/app/kanvra/id6804647699
 
-- Solitaire Friends — classic solitaire for mobile (progress on device; ads via Unity LevelPlay in v2.1)
+- Solitaire Friends — classic solitaire for mobile (on-device progress, optional Remove Ads purchase in v2.2)
   - https://kadirkasim.com/games/solitaire-friends
   - Support: https://kadirkasim.com/games/solitaire-friends/support
   - Privacy: https://kadirkasim.com/games/solitaire-friends/privacy

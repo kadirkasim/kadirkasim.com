@@ -1,5 +1,7 @@
 # kadirkasim.com
 
+[Multi-site architecture and staging tests](docs/multisite.md). Production deployments are managed separately by the Server project.
+
 ```bash
 npm install
 npm run dev

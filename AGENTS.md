@@ -1,6 +1,6 @@
 # kadirkasim.com
 
-Headquarters of **Kadir Kasim**. English first. Stack when code exists: Next.js, TypeScript, Tailwind, Vercel (Hobby).
+Headquarters of **Kadir Kasim**. English first. Next.js, TypeScript, Tailwind on a private VPS. Read [docs/multisite.md](docs/multisite.md) for C5-B routing and staging.
 
 ## Load context by task (do not dump all docs)
 

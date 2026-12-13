@@ -1,22 +1,17 @@
-import type { Metadata } from "next";
-import { HomePage } from "@/components/HomePage";
-import { getSite } from "@/lib/content";
-import { getLocale } from "@/lib/locale";
-import { pageMetadata } from "@/lib/seo";
+import MainHome, { generateMetadata as mainMetadata } from "@/sites/kadirkasim/Home";
+import WoDue from "@/sites/wodue/Home";
+import Solitaire from "@/sites/solitaire-friends/Home";
+import { currentSite } from "@/sites/request";
+import { gameMeta } from "@/sites/shared/metadata";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const locale = await getLocale();
-  const site = getSite(locale);
-
-  return pageMetadata({
-    title: site.title,
-    description: `${site.title} — ${site.tagline}`,
-    path: "/",
-    absoluteTitle: true,
-  });
+export async function generateMetadata() {
+  const { site, index } = await currentSite();
+  if (site === "kadirkasim") return mainMetadata();
+  return gameMeta(site, "/", index);
 }
 
 export default async function Page() {
-  const locale = await getLocale();
-  return <HomePage site={getSite(locale)} locale={locale} />;
+  const { site } = await currentSite();
+  const Home = { kadirkasim: MainHome, wodue: WoDue, "solitaire-friends": Solitaire }[site];
+  return <Home />;
 }

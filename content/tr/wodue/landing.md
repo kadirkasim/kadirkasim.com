@@ -1,20 +1,8 @@
 ---
 title: WoDue
-eyebrow: Kelime oyunu · Beta
-metaDescription: >-
-  WoDue, Kadir Kasim’in beta hazırlığındaki Türkçe kelime oyunu. Gizlilik politikası ve destek.
-tagline: Türkçe bir kelime oyunu.
-description: >-
-  Diğer oyuncuların kayıtlı oyunlarına, sanal rakibe veya arkadaşlarına karşı kelime maçları oyna; haftalık liglerde yüksel.
-note: >-
-  WoDue beta için hazırlanıyor. Henüz herkese açık mağazalarda yok. Oyun şu an yalnız Türkçe.
-sections:
-  - title: Hesap
-    paragraphs:
-      - >-
-        Misafir olarak başlayabilirsin. E-posta bağlamak isteğe bağlıdır; hesabını başka bir cihazda tek kullanımlık kodla geri yüklemeni sağlar. Parola yoktur.
-  - title: Reklam
-    paragraphs:
-      - >-
-        Bu beta sürümü reklam göstermez.
+storeUrl: https://apps.apple.com/tr/app/wodue/id6827569088
+eyebrow: Türkçe kelime oyunu
+tagline: Sıradaki kelime sende.
+metaDescription: WoDue ile Türkçe kelime maçları oyna. Arkadaşlarınla yarış veya Nova ile pratik yap.
+description: Arkadaşlarınla Türkçe kelime maçları oyna ya da çevrimdışıyken Nova ile pratik yap.
 ---

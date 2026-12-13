@@ -1,26 +1,26 @@
 import { NextResponse } from "next/server";
-import { LOCALE_COOKIE, parseLocale } from "@/lib/locale";
+import { LOCALE_COOKIE, isLocale } from "@/lib/locale";
 
 export async function POST(request: Request) {
-  let localeRaw: unknown;
-  let redirectPath = "/";
-
-  try {
-    const body = (await request.json()) as { locale?: unknown; redirect?: unknown };
-    localeRaw = body.locale;
-    if (typeof body.redirect === "string" && body.redirect.startsWith("/")) {
-      redirectPath = body.redirect;
-    }
-  } catch {
-    return NextResponse.json({ ok: false }, { status: 400 });
+  const origin = request.headers.get("origin");
+  if (origin && URL.parse(origin)?.host !== request.headers.get("host")) {
+    return NextResponse.json({ ok: false }, { status: 403 });
   }
-
-  const locale = parseLocale(typeof localeRaw === "string" ? localeRaw : undefined);
-  const response = NextResponse.json({ ok: true, locale, redirect: redirectPath });
-  response.cookies.set(LOCALE_COOKIE, locale, {
+  const data = await request.json().catch(() => null);
+  if (!isLocale(data?.locale)) return NextResponse.json({ ok: false }, { status: 400 });
+  const redirect =
+    typeof data.redirect === "string" && /^\/(?!\/)[a-zA-Z0-9/-]*$/.test(data.redirect)
+      ? data.redirect
+      : "/";
+  const response = NextResponse.json({ ok: true, locale: data.locale, redirect });
+  response.cookies.set(LOCALE_COOKIE, data.locale, {
     path: "/",
-    maxAge: 60 * 60 * 24 * 365,
+    maxAge: 31536000,
     sameSite: "lax",
+    httpOnly: true,
+    secure:
+      process.env.WEB_STAGE === "production" ||
+      request.headers.get("x-forwarded-proto") === "https",
   });
   return response;
 }

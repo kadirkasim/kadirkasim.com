@@ -1,25 +1,15 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl, indexedPaths } from "@/lib/seo";
+import { currentSite } from "@/sites/request";
+import { products, publicOrigin } from "@/sites/registry";
+import { indexedPaths } from "@/lib/seo";
 
-const priorityByPath: Record<string, number> = {
-  "/": 1,
-  "/apps/kanvra": 0.9,
-  "/games/solitaire-friends": 0.9,
-  "/apps/kanvra/support": 0.5,
-  "/apps/kanvra/privacy": 0.5,
-  "/games/solitaire-friends/support": 0.5,
-  "/games/solitaire-friends/privacy": 0.5,
-  "/wodue": 0.7,
-  "/wodue/support": 0.5,
-  "/wodue/privacy": 0.5,
-};
-
-export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-  return indexedPaths.map((path) => ({
-    url: absoluteUrl(path),
-    lastModified,
+export const dynamic = "force-dynamic";
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const { site } = await currentSite();
+  const paths = site === "kadirkasim" ? indexedPaths : products[site].paths;
+  return paths.map((path) => ({
+    url: publicOrigin(site) + (path === "/" ? "" : path),
     changeFrequency: path === "/" ? "weekly" : "monthly",
-    priority: priorityByPath[path] ?? 0.6,
+    priority: path === "/" ? 1 : 0.6,
   }));
 }

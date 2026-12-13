@@ -21,6 +21,7 @@ export type WoDueDoc = {
   updated: string;
   eyebrow: string;
   tagline: string;
+  storeUrl: string;
   description: string;
   note: string;
   sections: WoDueSection[];
@@ -71,6 +72,7 @@ export function getWoDue(page: WoDuePage, locale: Locale = defaultLocale): WoDue
     updated: text(data.updated),
     eyebrow: text(data.eyebrow),
     tagline: text(data.tagline),
+    storeUrl: text(data.storeUrl),
     description: text(data.description),
     note: text(data.note),
     sections: sections(data.sections),

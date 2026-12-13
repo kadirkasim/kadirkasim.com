@@ -1,4 +1,4 @@
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 
 export const locales = ["en", "tr"] as const;
 export type Locale = (typeof locales)[number];
@@ -15,6 +15,8 @@ export function parseLocale(value: string | undefined | null): Locale {
 }
 
 export async function getLocale(): Promise<Locale> {
+  const language = (await headers()).get("x-web-language");
+  if (isLocale(language)) return language;
   const jar = await cookies();
   return parseLocale(jar.get(LOCALE_COOKIE)?.value);
 }

@@ -5,14 +5,14 @@ kind: game
 status: live
 year: "2026"
 category: Mobile game
-tagline: Classic solitaire — deal, play, solve.
-description: Solitaire Friends is a focused solitaire game for mobile. Version 2.1. Progress stays on your device. There is no account.
+tagline: Klondike at your pace.
+description: Play Solitaire Friends 2.2 offline with Draw 1 or Draw 3. Progress stays on your device. A one-time purchase lets you remove ads.
 storeUrl: "https://apps.apple.com/us/app/solitaire-friends-2026/id6754052336"
-privacyUpdated: "2026-09-15"
+privacyUpdated: "2026-12-13"
 onDevice: true
 ads: true
 analytics: false
-iap: false
+iap: true
 adNetwork: Unity LevelPlay (ironSource)
 adPartners: Unity Ads and ironSource Ads
 adUsedLabel: "Unity LevelPlay: Unity Ads and ironSource Ads"
@@ -34,15 +34,13 @@ technologies:
   - Unity
   - C#
   - iOS
-problem: Many solitaire apps open with accounts, clutter, or noise before you ever see a deal. The game should feel immediate — tap in, play a hand, see if you solve it.
-solution: A clear solitaire loop on mobile. Title screen, deal, play, solve. Progress stays on device. Version 2.1 shows ads through Unity LevelPlay (Unity Ads and ironSource Ads).
+problem: A quick break can turn into a game you want to finish later.
+solution: Classic Klondike saves your place on the device. No account is required.
 sections:
-  - title: What it does
-    body: Solitaire Friends is classic solitaire for mobile. You resume a game or start a classic deal, move cards with touch, and aim to clear the board. When a hand is finished you see the outcome — time, moves, and score — then you can deal again. The focus is the table, not a social feed or a long setup.
-  - title: How to use it
-    body: Open the app, choose Resume or Classic Game from the title screen, and play the board. Drag or tap according to the rules of the deal. When you solve a layout, review the result and start another. Game progress stays on your device. If you reinstall, local progress is cleared. On iOS, Apple’s Allow Tracking prompt may appear before ads start — you can allow or ask not to track.
-  - title: How it was built
-    body: The game is built in Unity with C# for mobile. Version 2.1 wires advertising through Unity LevelPlay so Unity Ads and ironSource Ads can serve and measure ads. Authorized sellers are listed in app-ads.txt on this site. The product side includes the play loop, title and solved screens, on-device progress, and the support and privacy pages required for the Store.
+  - title: Classic play
+    body: Draw one or three cards. Use hints and undo moves as you work to complete the four foundations.
+  - title: Advertising
+    body: The free game shows ads through Unity LevelPlay. You can restore a Remove Ads purchase in Settings.
 ---
 
-Version 2.1 includes ads from Unity LevelPlay. Game progress stays on your device. There is no account.
+Play iOS 2.2 in English or Turkish.

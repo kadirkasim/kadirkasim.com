@@ -32,9 +32,5 @@ sections:
   - title: Hesabı silme
     paragraphs:
       - >-
-        Oyunda Ayarlar › Hesabım › Hesabı sil yolunu izle. Silme geri alınamaz. Gizlilik politikası neyin kaldırıldığını ve neyin kalabileceğini açıklar.
-  - title: Reklam
-    paragraphs:
-      - >-
-        WoDue’nun bu beta sürümü reklam göstermez.
+        Oyunda Profil › Hesabım › Hesabı sil yolunu izle. Silme geri alınamaz. Gizlilik politikası neyin kaldırıldığını ve neyin kalabileceğini açıklar.
 ---
