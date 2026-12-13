@@ -1,7 +1,10 @@
-import { NextResponse } from "next/server";
-
-/** Permanent redirect that keeps the query string; locale rides on the cookie, so URLs stay shared. */
-export function redirectToWoDue(request: Request, target: string) {
-  const url = new URL(request.url);
-  return NextResponse.redirect(new URL(`${target}${url.search}`, url), 308);
+/** These same-origin aliases are used by already shipped game clients. */
+export function redirectToWoDue(
+  request: Request,
+  target: "/wodue" | "/wodue/privacy" | "/wodue/support",
+) {
+  return new Response(null, {
+    status: 308,
+    headers: { Location: target + new URL(request.url).search },
+  });
 }
