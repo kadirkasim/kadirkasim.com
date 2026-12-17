@@ -1,0 +1,347 @@
+@font-face {
+  font-family: WoDueNunito;
+  src: url("../../../public/media/wodue/a3/fonts/Nunito-SemiBold.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 600;
+}
+@font-face {
+  font-family: WoDueNunito;
+  src: url("../../../public/media/wodue/a3/fonts/Nunito-ExtraBold.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 800;
+}
+@font-face {
+  font-family: WoDueNunito;
+  src: url("../../../public/media/wodue/a3/fonts/Nunito-Black.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 900;
+}
+html.site[data-game="wodue"] {
+  --brand: #693ad6;
+  --type: #2b1943;
+  --paper: #faf8fe;
+  --face: WoDueNunito, system-ui, sans-serif;
+  --wo-header: 72px;
+  --wo-width: min(1200px, 89%);
+  scroll-padding-top: 0;
+}
+.site[data-game] body {
+  font: 600 18px/1.5 var(--face);
+  color: var(--type);
+  background: var(--paper);
+}
+.site[data-game] main {
+  display: block;
+  min-width: 0;
+}
+.site :focus-visible {
+  outline: 3px solid #301367;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 4px white;
+}
+.site button {
+  cursor: pointer;
+}
+.site :global(.game-doc) {
+  padding-block: clamp(0px, 1vw, 14px) clamp(24px, 6vw, 68px);
+  font-size: clamp(16px, 1.7vw, 18px);
+}
+.site :global(.game-doc) h2 {
+  font-weight: 900;
+}
+.site :global(.game-doc) a {
+  color: #5727b5;
+  font-weight: 800;
+  display: inline-block;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  min-height: 44px;
+  line-height: 1.5;
+  padding-block: 9px;
+}
+.skip {
+  position: fixed;
+  top: 8px;
+  left: 10px;
+  padding: 12px;
+  z-index: 10;
+  transform: translateY(-160%);
+  background: white;
+}
+.skip:not(:focus) {
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+.skip:focus {
+  transform: none;
+}
+.header,
+.foot {
+  width: var(--wo-width);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+.header {
+  height: var(--wo-header);
+  z-index: 3;
+  gap: 6px;
+}
+.header nav,
+.foot nav {
+  display: flex;
+  align-items: center;
+  margin: auto;
+  gap: clamp(20px, 2.2vw, 36px);
+}
+.header a,
+.foot a,
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 900;
+  min-height: 44px;
+  min-width: 44px;
+  gap: 7px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.icon {
+  width: 38px;
+  border-radius: 24%;
+  box-shadow: 0 4px 8px #4d22802b;
+}
+.brand span {
+  position: relative;
+  width: 96px;
+  aspect-ratio: 3.6;
+  overflow: hidden;
+}
+.brand span img {
+  position: absolute;
+  width: 121.6%;
+  max-width: none;
+  top: 50%;
+  left: -11.1%;
+  transform: translateY(-50%);
+}
+.language {
+  margin-left: auto;
+}
+.language [role="group"] {
+  display: flex;
+  gap: 0;
+  background: #ffffff85;
+  flex-direction: row-reverse;
+  border: none;
+  padding: 2px;
+}
+.language button {
+  padding: 0;
+  min-width: 44px;
+  height: 44px;
+  letter-spacing: 0.01em;
+  font-size: 13px;
+  font-weight: 900;
+  color: #553c76;
+}
+.language button[aria-pressed="true"] {
+  color: #6131c9;
+  background: white;
+  box-shadow: 0 1px 7px #4e237523;
+}
+.toggle {
+  width: 44px;
+  order: 5;
+  margin-right: -7px;
+}
+.header .download {
+  padding: 0 21px;
+  min-height: 46px;
+  background: linear-gradient(175deg, #9154f7, #612ac9);
+  color: white;
+  box-shadow:
+    0 3px #421693,
+    0 7px 16px #6a38ca36;
+  border-radius: 99px;
+}
+.header > a.download {
+  display: none;
+}
+.header nav {
+  position: absolute;
+  right: 0;
+  top: 94%;
+  background: white;
+  padding: 16px;
+  border-radius: 22px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1px;
+  box-shadow: 0 12px 45px #35155a36;
+  min-width: 215px;
+}
+.header nav a:not(.download) {
+  justify-content: flex-start;
+  padding: 0 10px;
+}
+.header nav[data-open="false"] {
+  display: none;
+}
+@media (max-width: 799px) {
+  .header nav {
+    max-height: calc(100dvh - var(--wo-header) - 12px);
+    overflow-y: auto;
+  }
+}
+@media (max-width: 425px) {
+  .foot nav {
+    flex-wrap: wrap;
+  }
+  .foot nav a {
+    width: 48%;
+  }
+}
+.foot {
+  padding: 26px 0;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  border-top: 1px solid #eae2fb;
+}
+.foot .icon {
+  width: 32px;
+}
+.foot .brand span {
+  width: 80px;
+}
+.foot a {
+  font-size: 14px;
+  font-weight: 800;
+}
+.foot > a:nth-last-child(2) {
+  margin-left: auto;
+}
+.foot nav {
+  order: 5;
+  width: 100%;
+  justify-content: space-between;
+  gap: 4px;
+}
+.foot .up {
+  border-radius: 50%;
+  background: #efe8ff;
+  color: #5827b5;
+  width: 44px;
+}
+@media (min-width: 800px) {
+  .site[data-game="wodue"] {
+    --wo-header: 90px;
+  }
+  .foot {
+    padding: 40px 0;
+  }
+  .foot nav {
+    order: initial;
+    width: auto;
+    gap: 26px;
+  }
+  .foot a {
+    font-size: 16px;
+  }
+  .foot > a:nth-last-child(2) {
+    margin-left: 0;
+  }
+  .header > a.download {
+    display: inline-flex;
+    margin-left: 14px;
+  }
+}
+@media (min-width: 1100px) {
+  .site[data-game="wodue"] {
+    --wo-header: clamp(92px, 7vw, 110px);
+  }
+  .header {
+    width: min(1200px, 86%);
+    gap: 12px;
+  }
+  .header nav,
+  .header nav[data-open="false"] {
+    display: flex;
+    flex-direction: row;
+    position: static;
+    box-shadow: none;
+    background: none;
+    padding: 0;
+    gap: clamp(14px, 1.7vw, 28px);
+    white-space: nowrap;
+  }
+  .header nav a:not(.download) {
+    padding: 0;
+  }
+  .toggle,
+  .header nav .download {
+    display: none;
+  }
+  .language {
+    margin: 0;
+  }
+  .icon {
+    width: 48px;
+  }
+  .brand span {
+    width: 129px;
+  }
+  .header > a.download {
+    margin-left: 4px;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1210px) {
+  .header { width: 93%; }
+  .header nav a { font-size: 15px; }
+}
+@media (max-width: 360px) {
+  .header,
+  .foot {
+    width: 93%;
+  }
+  .brand span {
+    width: 78px;
+  }
+  .icon {
+    width: 34px;
+  }
+  .foot a {
+    font-size: 13px;
+  }
+  .foot {
+    gap: 6px;
+  }
+}
+@media (hover: hover) {
+  .header nav a:hover:not(.download),
+  .foot a:hover {
+    color: #693ad6;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .header .download:hover {
+    background: #5522c6;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.site[data-game] {
+    scroll-behavior: auto;
+  }
+  .site * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

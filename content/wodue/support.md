@@ -1,36 +1,40 @@
 ---
 title: WoDue
 metaDescription: >-
-  WoDue support: email codes, switching accounts, purchases, match results, notifications, and deleting your account.
+  Get help with WoDue sign-in codes, changing devices, your Word Notebook, purchases, match results and account deletion.
 lead: >-
-  Email {email}. Include your device model, iOS version, WoDue version, and a short description of what happened. A screenshot helps; please hide any personal information on it first.
+  Email {email} for help. Include your device model, operating system and WoDue versions, and a short description of what happened and when. Hide personal information before attaching a screenshot.
 notice: >-
-  We will never ask for your email verification code, a password, or your payment card details. Do not send them to anyone.
+  Never send your verification code, password or payment card details. We do not need them for support.
 sections:
-  - title: The email code does not arrive
+  - title: My email code has not arrived
     paragraphs:
       - >-
-        Check your spam or junk folder, and make sure the address is typed correctly. Wait a moment, then use Yeniden gönder (Resend) in the game. If it still does not arrive, email us from the same address.
-  - title: Switching accounts and progress
+        Check your email address and spam folder. When the countdown ends, tap “Yeniden kod gönder” (Resend code). If the code still does not arrive, contact us from that email address.
+  - title: Changing devices and keeping your progress
     paragraphs:
       - >-
-        Your progress is stored with your account on the server. To get it back on a new device, sign in with the email address you linked. When you switch from a guest account to an existing linked account, the guest’s progress is not merged into it. A guest account that was never linked may not be recoverable after you delete the app.
+        To access your account on the server from another device, sign in with the email address you linked to WoDue. Switching to another account does not merge your guest progress into it. If you remove the app or change devices before linking an email, you may lose access to your guest account.
+      - >-
+        Your Word Notebook, Letter Hunt, Last Move and Word Marathon Practice records belong to the profile on your device. Signing in with the same email does not transfer them to your new device.
   - title: Store and purchases
     paragraphs:
       - >-
-        Purchases are tied to your WoDue account, so make sure you are signed in to the same account. For permanent purchases, use Satın alımları geri yükle (Restore purchases) in the game. Bonuses you have already used up are not given back by a restore. If something you paid for is missing, email us with the purchase date and the item name. Please do not buy it again to fix the problem.
+        Check that you are using the WoDue account you used for the purchase. For permanent purchases, select “Satın alımları geri yükle” (Restore purchases) in the game. This does not restore bonuses you have already used.
+      - >-
+        If an item you paid for is missing, please do not buy it again. Email us the item name and purchase date.
   - title: Match results and connection
     paragraphs:
       - >-
-        You can play against Nova, the virtual opponent, without an internet connection. Starting a new match against a real player or a friend needs a connection. If your connection drops during a match that has already started, you can still finish it; the result is sent to the server and updated once you are back online.
+        You can play against Nova offline. Offline duels and Word Marathon Practice do not count towards weekly rankings. Live Duel and Word Marathon tournaments need an internet connection.
       - >-
-        If a result looks wrong, check your connection first, then open the result again. If the problem stays, email us with the approximate time and the opponent’s display name.
-  - title: Notifications
+        If a result is missing, check your connection and reopen the results screen. If the problem continues, send us the game mode, approximate time and your opponent’s display name, if applicable.
+  - title: Notifications and ad preferences
     paragraphs:
       - >-
-        You can turn WoDue notifications on or off in your device’s Settings › Notifications › WoDue.
+        On iPhone and iPad, manage notifications in Settings › Notifications › WoDue. If you see Reklam tercihleri (Ad preferences) in the game’s Ayarlar (Settings) menu, you can change your choices there. Apple’s tracking permission is managed separately in iOS Settings.
   - title: Deleting your account
     paragraphs:
       - >-
-        Go to Profil › Hesabım › Hesabı sil (Profile › My Account › Delete account) in the game. Deletion cannot be undone. The privacy policy explains what is removed and what can remain.
+        In the game, open Profil › Hesabım › Hesabı sil (Profile › My Account › Delete account). You can also open Hesabım from Ayarlar (Settings). Tap Devam (Continue), then Hesabımı sil (Delete my account). This cannot be undone. If you cannot access your account, email support. We need to verify that the account is yours before processing your request.
 ---

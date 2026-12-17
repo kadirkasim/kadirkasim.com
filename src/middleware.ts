@@ -27,11 +27,21 @@ export function middleware(req: NextRequest) {
   headers.delete("x-api-key");
   headers.delete("x-admin-key");
   headers.set("x-forwarded-host", authority!);
+  // Keep the existing product ingress. Only this exact, language-independent GET/HEAD
+  // is a data request. No search input, account or preview fields go to the game.
+  if (site === "wodue" && path === "/dictionary" && req.nextUrl.search === "?data=accepted-v1") {
+    const url = req.nextUrl.clone();
+    url.pathname = "/dictionary/accepted";
+    headers.delete("cookie");
+    return NextResponse.rewrite(url, { request: { headers } });
+  }
   const requested = req.nextUrl.searchParams.get("lang");
   const saved = req.cookies.get("locale")?.value;
+  const defaultTurkish =
+    site === "wodue" ||
+    (site === "solitaire-friends" && /^tr\b/i.test(headers.get("accept-language") || ""));
   const language =
-    [requested, saved].find((x) => x === "tr" || x === "en") ||
-    (site !== "kadirkasim" && /^tr\b/i.test(headers.get("accept-language") || "") ? "tr" : "en");
+    [requested, saved].find((x) => x === "tr" || x === "en") || (defaultTurkish ? "tr" : "en");
   headers.delete("cookie");
   if (saved === "en" || saved === "tr") headers.set("cookie", "locale=" + saved);
   headers.set("x-web-language", language);

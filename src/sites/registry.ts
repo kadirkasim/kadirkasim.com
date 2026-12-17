@@ -6,7 +6,7 @@ export const products = {
     stage: "wodue-staging.kadirkasim.com",
     icon: "/media/wodue/icon.png",
     color: "#5226ab",
-    paths: ["/", "/support", "/privacy", "/delete-account"],
+    paths: ["/", "/dictionary", "/support", "/privacy", "/delete-account"],
   },
   "solitaire-friends": {
     name: "Solitaire Friends",
@@ -57,7 +57,7 @@ export function accepts(site: Site, path: string, method: string) {
   if (path === "/api/locale") return method === "POST";
   if (method !== "GET" && method !== "HEAD") return false;
   if (site === "kadirkasim")
-    return !["/support", "/privacy", "/delete-account", "/terms"].includes(path);
+    return !["/dictionary", "/support", "/privacy", "/delete-account", "/terms"].includes(path);
   return (
     products[site].paths.includes(path) ||
     path === products[site].icon ||

@@ -1,0 +1,164 @@
+{
+  "title": "What shall",
+  "accent": "we play today?",
+  "games": "Games",
+  "preview": "Example screen",
+  "rules": "How to play",
+  "close": "Close",
+  "back": "Back to games",
+  "duel": {
+    "name": "Duel",
+    "title": "Four sets. Seven letters in the final word.",
+    "intro": "Start with four letters and add one each set. The fewer guesses you need, the more points you score.",
+    "alt": "A sample seven-letter set in Klasik Düello with colored guesses, a timer and boosters.",
+    "rules": [
+      {
+        "heading": "Classic Duel",
+        "text": "Play against the recorded performance of someone who solved the same four words. If no suitable recording is available, Nova becomes your virtual opponent. A word outside the dictionary or a repeat guess in the same set costs no attempt. The clock keeps running."
+      },
+      {
+        "heading": "Live Duel",
+        "text": "Send a friend request with a friend code, or scan a QR code on supported iOS devices. Once you’re friends, send a separate duel invitation. Only a friend who accepts can play you live. You solve the same four words while scores, finished sets and the leader’s crown update in real time. Your guesses stay private."
+      },
+      {
+        "heading": "Time and points",
+        "text": "You get five guesses per set and 60 seconds per guess. A correct answer scores 100, 80, 60, 40 or 20 points, depending on the attempt. If you miss the word or run out of time, the set scores zero."
+      },
+      {
+        "heading": "Boosters",
+        "text": "Key reveals a letter in the position you choose. Two Letters reveals up to two. Extra Time adds 30 seconds to your current guess. Use each booster once per set."
+      },
+      {
+        "heading": "After the match",
+        "text": "If scores are tied, the player with less active time wins. If times also match, it’s a draw. Review set scores in the match summary, share the result or invite your friend to a rematch."
+      }
+    ]
+  },
+  "summary": "Sample match summary",
+  "summaryAlt": "A sample match summary with four set scores, total points and active time for both players.",
+  "daily": {
+    "name": "Daily Word",
+    "title": "A fresh word every day.",
+    "intro": "Five letters, six guesses. Take your time and share your result without giving away the answer.",
+    "alt": "A Günün Kelimesi example showing five-letter guesses and weekly stamps.",
+    "rules": [
+      {
+        "heading": "Daily streak",
+        "text": "Solve a new Turkish word each day and track your streak. There’s no timer and there are no boosters."
+      },
+      {
+        "heading": "Three stamps earn a Key",
+        "text": "Earn a stamp for each solution verified that day. Collect three stamps by solving the puzzle on three different days in the same week. Those days don’t have to be consecutive."
+      }
+    ]
+  },
+  "marathon": {
+    "name": "Word Marathon",
+    "title": "How many words can you solve in a row?",
+    "intro": "There’s no clock. Each word you solve extends your streak. Miss one and your streak ends, but your record stays.",
+    "alt": "A Kelime Maratonu tournament example with the current streak and personal best side by side.",
+    "rules": [
+      {
+        "heading": "Tournament",
+        "text": "You get six guesses for each five-letter word. Your longest unbroken streak of the week determines your online tournament ranking."
+      },
+      {
+        "heading": "Practice",
+        "text": "You can practice offline. Practice results have no effect on your tournament streak or ranking."
+      }
+    ]
+  },
+  "hunt": {
+    "name": "Letter Hunt",
+    "title": "Make three words from seven letters.",
+    "intro": "Tap the tiles one by one or slide your finger across the letters. Keep going after you find three words.",
+    "alt": "A Harf Avı example starts with the letters of PAMUK plus L and O in a circle. All three word slots are empty.",
+    "rules": [
+      {
+        "heading": "Where do the letters come from?",
+        "text": "When yesterday’s Daily Word works for this puzzle, two more letters join it. Other days bring a separate set of seven letters. The starting word doesn’t count."
+      },
+      {
+        "heading": "Find words in the circle",
+        "text": "Find three different words of four to seven letters each day. Use each tile only once per word. Words of five, six or seven letters get a special celebration."
+      }
+    ]
+  },
+  "last": {
+    "name": "Last Move",
+    "title": "Two rows of clues. Two guesses.",
+    "intro": "Take over the board. Read the first two rows and solve the five-letter word in two guesses or less.",
+    "alt": "A Son Hamle example shows two rows of colored clues, two empty rows and a star counter.",
+    "rules": [
+      {
+        "heading": "Three new boards every Saturday",
+        "text": "Earn two stars on your first guess or one on your second, for up to six stars in total. Your first round counts. Replaying won’t change your score."
+      },
+      {
+        "heading": "Compare stars",
+        "text": "Use an invitation message or a seven-digit result code to compare stars with a friend. The code only carries the score. You can play at different times, and the comparison stays outside the leagues."
+      }
+    ]
+  },
+  "tutorial": {
+    "lead": "Every color",
+    "emphasis": "is a clue.",
+    "choose": "Pick a sample set",
+    "turn": "In a duel, you play sets of four, five, six and seven letters in order. Try any of the sets here.",
+    "unit": "letters",
+    "guess": "First guess",
+    "answer": "Answer",
+    "question": "Can you guess the Turkish word?",
+    "reveal": "Show answer",
+    "again": "Try again",
+    "legend": [
+      "Right spot",
+      "Different spot",
+      "Absent or extra"
+    ],
+    "examples": [
+      {
+        "guess": "LAMA",
+        "answer": "ELMA",
+        "tips": [
+          "M and the last A are in the right spots.",
+          "L belongs in the word, just not first.",
+          "Only one A fits. The first A is extra."
+        ]
+      },
+      {
+        "guess": "KİTAP",
+        "answer": "KALEM",
+        "tips": [
+          "Keep K in first place.",
+          "A belongs somewhere other than fourth.",
+          "There’s no İ, T or P in this word."
+        ]
+      },
+      {
+        "guess": "BALKON",
+        "answer": "BARDAK",
+        "tips": [
+          "The word starts with BA.",
+          "Move K to another spot.",
+          "You can rule out L, O and N."
+        ]
+      },
+      {
+        "guess": "BİLEZİK",
+        "answer": "KELEBEK",
+        "tips": [
+          "Keep L, E and the final K in place.",
+          "B belongs in the word, just not first.",
+          "Rule out dotted İ and Z."
+        ]
+      }
+    ],
+    "definitions": [
+      "Green letters are in the right spot.",
+      "Orange letters belong elsewhere in the word.",
+      "Gray letters are missing from the word or used too many times."
+    ]
+  },
+  "how": "How to play"
+}

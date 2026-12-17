@@ -19,7 +19,8 @@ export default async function OpenGraphImage() {
   const { site } = await currentSite();
   if (site !== "kadirkasim") {
     const product = products[site];
-    const bytes = await readFile(path.join(process.cwd(), "public", product.icon));
+    const icon = site === "wodue" ? "media/wodue/a3/w-og.png" : product.icon;
+    const bytes = await readFile(path.join(process.cwd(), "public", icon));
     return new ImageResponse(
       (
         <div

@@ -1,0 +1,148 @@
+{
+  "baseSHA256": "5596c74ffac665745923beece7aa7ff0f4d263f7f760fd69bcf3d764919830cf",
+  "archive": "dist/wodue-web-43f328144ad2.tar.gz",
+  "archiveSHA256": "43f328144ad28982a788fa9c43022ee64dc044aeb6546dbdb3a958a32a1c1f2f",
+  "count": 245,
+  "changeSet": [
+    {
+      "file": "content/tr/wodue/a3.json",
+      "before": "e0de7818d99ae3d70c70e830ced9d92b757a7fb3e40d86b2f62251e004ae3915",
+      "after": "e188f07bb35a9a2c4b76f109dfe28956dd9130749e307c6c1d44ddbc8346613a"
+    },
+    {
+      "file": "content/tr/wodue/demo.json",
+      "before": null,
+      "after": "a85ed243c7c2430806e47d95cc98d2f0fc470db36ec022eed7741dbdbd8f67bd"
+    },
+    {
+      "file": "content/tr/wodue/games.json",
+      "before": "be5bbc2eac75caef3c8f49b36df0bf3cc5846bdfdc1cfe2e93f417dfdecd52cd",
+      "after": "127aeeb469b6f69b29825c58cd0d596f62b9a9a19acd7b634d782321d2cd0934"
+    },
+    {
+      "file": "content/wodue/a3.json",
+      "before": "0c6835165f9ad388dc30f2fb6cdf7d574976f78de027ee23a33ee6b1dbaa2eb6",
+      "after": "feadcb42bc63af0bfdf619d37e2218177e103f535f704b1deb13ba2a9adfd4b8"
+    },
+    {
+      "file": "content/wodue/demo.json",
+      "before": null,
+      "after": "c10417c88169aa17eb64e6cc4fbe544b3eac3e833c1ec4abc945b6094eab8c9b"
+    },
+    {
+      "file": "content/wodue/games.json",
+      "before": "4f3d3e9467a66a2ff5a453eaf48ed081e71394ea8e1da02af4a957d473a44d41",
+      "after": "535bc122654b1f88b80955eced06c97d13e550e7df2de3602bc3824f9bb44989"
+    },
+    {
+      "file": "content/wodue/guesses.json",
+      "before": null,
+      "after": "bd132c6cee305eea45cc50062dca48269c4b9f2988f89ee118442acc09a00a8c"
+    },
+    {
+      "file": "src/middleware.ts",
+      "before": "98c20461f162dd5afc1f305c78cbff627ff6ba4a2250f349875c3eb0ce753bea",
+      "after": "c9797df63ab5e2611df9a6ac92cd89ec5da52f72caf02d1bf25bb837ffd6acdb"
+    },
+    {
+      "file": "src/sites/wodue/Demo.module.css",
+      "before": null,
+      "after": "0936eae4db2a8a3938c75efbf9ea2178f99c4ae84c5f27ab9b32be335dade793"
+    },
+    {
+      "file": "src/sites/wodue/Demo.tsx",
+      "before": null,
+      "after": "3aae1e19c91e344d4ef5459edbb28f66046c4421a9e404a6de0ba11eb89825c0"
+    },
+    {
+      "file": "src/sites/wodue/Games.module.css",
+      "before": "ffea55fac334988d504d9425520a933c95a6494d51b0e65aaeb12f3f3b7ba774",
+      "after": "c18ae8f605835a67902850cec05fbfd33343679a42e33419f3d59fa59376f232"
+    },
+    {
+      "file": "src/sites/wodue/Games.tsx",
+      "before": "31d10be70ff9833643648e25da26ac97f8cf855ff4ab252d85a7d6393a6e504b",
+      "after": "71873709acc58e88f8e458f4e7ae71aa2796edc81621cca5e6699df72ffc4cb3"
+    },
+    {
+      "file": "src/sites/wodue/Home.module.css",
+      "before": "75eb2921621778e8c0d08ef6093e33fe967c8f50868aff12876e14aa82855efd",
+      "after": "48b21d3decbee1a91ac584f660b3ebd2adff4c71c6f0309821eb19c64b9a526c"
+    },
+    {
+      "file": "src/sites/wodue/Home.tsx",
+      "before": "7ec532198d50cd262b2cded95dd764d81525efc1b2f1b1e3fe9d760aa6d41885",
+      "after": "d7dea3871debcb72b43f8e1c53a98049e60b74dd753d5a9ed848e1ba700ae54a"
+    },
+    {
+      "file": "src/sites/wodue/Hunt.tsx",
+      "before": "14a42a9182fb833f81f3343a4ce8177507f094b16047d80d9a6f11b8a3741050",
+      "after": "9a7ec69f678f2b354b50e4b00fe427ae70105932bd0b772638573c8cb7e10e22"
+    },
+    {
+      "file": "src/sites/wodue/MotionToggle.tsx",
+      "before": null,
+      "after": "95bb019c05d5892fa6578e90a23bbb6c300444a0b09c36a4f8ed6935ceb33af0"
+    },
+    {
+      "file": "src/sites/wodue/Zoom.module.css",
+      "before": "0a58437b7259e8e2176bf2252d6e03a856f8d8e341563c772dbfdfc979a88dea",
+      "after": "ce370967b6bd859fe6a28d4409da5355bbb8e15ad3ffe9e986a8c7357cfed547"
+    },
+    {
+      "file": "src/sites/wodue/Zoom.tsx",
+      "before": "fd0495ccd8a7994f6308e3a0156433ffc35dbddc4870dca428e6566c167461f3",
+      "after": "ce512fb59309501e62be9274de9376c8a45485477b4bf2abc2237ae7daea49c7"
+    },
+    {
+      "file": "src/sites/wodue/demoGame.ts",
+      "before": null,
+      "after": "134ffb14f9b243a66de8cd96022f8c015a8a3c2231c61aa35d085503fe0ed12a"
+    },
+    {
+      "file": "src/sites/wodue/dictionary.ts",
+      "before": null,
+      "after": "c474c8a69ba9339348f42136f02b2cd4306fc8a524fab211013e30e9d7d40530"
+    },
+    {
+      "file": "tests/preview-wodue.mjs",
+      "before": null,
+      "after": "06ffcdc1af87f92307e7e52d718d6d55e7ffa30e9b625e8d095ab3683f398088"
+    },
+    {
+      "file": "tests/sites.py",
+      "before": "d7d267ca9016ac1134bb799ec1dc2abb90081793f03526562881854beaad42de",
+      "after": "b225a8d7eb0ac51add59c5a0734f3c8f0aec25bfcc5b07f0801bbfe137e16026"
+    },
+    {
+      "file": "tests/wodue-demo.cjs",
+      "before": null,
+      "after": "b55000a7b18409fd068fb45f5ad25420313dca61f15bcf5ce9cb8210e0458cd3"
+    },
+    {
+      "file": "tests/wodue-game.mjs",
+      "before": null,
+      "after": "31504e4a0ba27f15d0ad4585a2ce5a33b9b7231acbbb9498cdc303bf5651ec92"
+    },
+    {
+      "file": "tests/wodue-motion.cjs",
+      "before": null,
+      "after": "128818fb52faca98473344f9588a56c3b8e19f50bde1e1c2ca5a9a91675b8b7c"
+    },
+    {
+      "file": "tests/wodue-routes.py",
+      "before": null,
+      "after": "887a0067d073bad3e8d4cdbb6d7585629fc814331bea6ae8561a8db5628af118"
+    },
+    {
+      "file": "tests/wodue-zoom.cjs",
+      "before": null,
+      "after": "045a42b4fa6fe195cb7d2f3c098dfe9e6e070b9a7cc9c2c3e9dfd7d2a85892f5"
+    },
+    {
+      "file": "tests/wodue.cjs",
+      "before": null,
+      "after": "cd0e498d525193e6e35b1ee8ece528afb8c1b692666e6b1f19d14c431683a9fd"
+    }
+  ]
+}

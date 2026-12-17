@@ -1,0 +1,94 @@
+{
+  "title": "WoDue · Beş Türkçe kelime oyunu",
+  "meta": "WoDue’da Düello ve Kelime Maratonu ile başla. Günün Kelimesi, Harf Avı ve Son Hamle’yi keşfet. Beş Türkçe kelime oyununu tarayıcında dene.",
+  "live": "Tek uygulamada 5 Türkçe kelime oyunu",
+  "headline": "Sıradaki kelime",
+  "accent": "sende!",
+  "description": "Arkadaşınla dört sette yarış, Kelime Maratonu’nda serini uzat ya da her gün yeni bir kelime çöz.",
+  "mainAction": "5 oyunu keşfet",
+  "download": "İndir",
+  "badge": "App Store’dan indir",
+  "scene": "İstanbul Boğazı ve Galata Kulesi önünde selamlaşan W ve D",
+  "dictionary": "Sözlük",
+  "nav": [
+    "Oyunlar",
+    "Nasıl oynanır?",
+    "Ligler",
+    "Sık sorulanlar"
+  ],
+  "menu": "Menü",
+  "navigation": "Ana menü",
+  "language": "Dil",
+  "goTop": "Yukarı dön",
+  "home": "WoDue ana sayfa",
+  "zoom": "Büyüt",
+  "close": "Kapat",
+  "league": {
+    "title": "Düelloda puan,",
+    "accent": "Maraton’da seri.",
+    "reset": "Yeni hafta Türkiye saatiyle pazartesi 00.00’da başlar.",
+    "duel": "Düello Ligi",
+    "marathon": "Kelime Maratonu",
+    "points": "O hafta tamamladığın ve sunucunun doğruladığı çevrimiçi Klasik Düello maçlarının puanları toplanır. Çevrimiçi Nova maçları da sayılır.",
+    "exceptions": "“En iyi 3” yalnızca karşılaştırma içindir. Arkadaş maçları, öğretici, terk edilen ve çevrimdışı maçlar lig dışıdır.",
+    "streak": "Turnuva’da haftanın en uzun kesintisiz serisi sıralamanı belirler. Bir kelimeyi kaçırırsan yeni bir seriye başlarsın.",
+    "practice": "Antrenman’da kendi hızında oyna. Bu seriler turnuva sıralamanı değiştirmez.",
+    "rewards": "Haftalık ödüller",
+    "places": [
+      [
+        "İlk 3",
+        "Madalya ve iki farklı yardımcı"
+      ],
+      [
+        "4–20. sıralar",
+        "Bir yardımcı"
+      ],
+      [
+        "Diğer dereceli katılımcılar",
+        "Katılım yıldızı"
+      ]
+    ],
+    "tie": "Aynı puanı veya seriyi yapanlar aynı ödülü alır.",
+    "profile": "Profilinde her iki yarışın madalyalarını, yıldızlarını, rozetlerini, galibiyet serini, istatistiklerini ve maç geçmişini görebilirsin.",
+    "image": "Haftalık madalyaların göründüğü örnek profil ekranı",
+    "caption": "Örnek ekran. İsimler ve dereceler temsilidir."
+  },
+  "faqTitle": "Aklına",
+  "faqAccent": "takılanlar",
+  "supportAction": "Destek sayfasını aç",
+  "faq": [
+    [
+      "Oyun hangi dilde?",
+      "Kelimeler ve oyun klavyesi Türkçe. TR / EN seçimi yalnızca sitenin dilini değiştirir."
+    ],
+    [
+      "Arkadaşımla nasıl oynarım?",
+      "Önce arkadaşlık isteği gönder, kabul edilince arkadaşını Canlı Düello’ya davet et. Son Hamle’de aynı anda oynamadan da sonuçlarınızı karşılaştırabilirsiniz."
+    ],
+    [
+      "Nova kim?",
+      "Klasik Düello’da başka bir oyuncunun kayıtlı performansına karşı yarışırsın. Uygun bir kayıt bulunamazsa sanal rakip Nova devreye girer."
+    ],
+    [
+      "İnternetsiz ne oynayabilirim?",
+      "Nova ile çevrimdışı düello yapabilir, Maraton Antrenmanı, Harf Avı ve Son Hamle oynayabilirsin. Canlı maçlar ve turnuva sıralaması için bağlantı gerekir."
+    ],
+    [
+      "Nasıl öğrenirim?",
+      "Etkileşimli öğreticiyi Ayarlar’dan yeniden açabilirsin. Renk körü modu ve azaltılmış hareket seçeneklerini de buradan ayarlayabilirsin."
+    ],
+    [
+      "Hesap açmam gerekiyor mu?",
+      "Misafir olarak başlayabilir, hesabına başka bir cihazdan erişmek için e-postanı bağlayabilirsin. Kelime Defteri bu cihazdaki profiline aittir."
+    ],
+    [
+      "WoDue ücretsiz mi?",
+      "WoDue’yu ücretsiz indirebilir, mağazadaki günlük hediyeni art arda toplayarak daha çok yardımcı kazanabilirsin. Oyunda reklamlar ve isteğe bağlı satın almalar var, Reklamsız + Bonus alsan da dilersen ödüllü video izleyebilirsin."
+    ]
+  ],
+  "ending": "İlk hangi oyunu",
+  "endingAccent": "deneyeceksin?",
+  "device": "iPhone ve iPad için ücretsiz indir.",
+  "pause": "Hareketi duraklat",
+  "resume": "Harekete devam et"
+}

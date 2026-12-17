@@ -1,0 +1,164 @@
+{
+  "title": "Bugün",
+  "accent": "ne oynasak?",
+  "games": "Oyunlar",
+  "preview": "Örnek ekran",
+  "rules": "Nasıl oynanır?",
+  "close": "Kapat",
+  "back": "Oyunlara dön",
+  "duel": {
+    "name": "Düello",
+    "title": "Dört set. Son kelime yedi harf.",
+    "intro": "İlk kelime dört harfli. Her sette bir harf eklenir. Ne kadar az tahmin yaparsan o kadar çok puan alırsın.",
+    "alt": "Klasik Düello örneğinde yedi harfli set, renkli tahminler, süre ve yardımcılar.",
+    "rules": [
+      {
+        "heading": "Klasik Düello",
+        "text": "Aynı dört kelimeyi daha önce çözmüş bir oyuncunun kayıtlı performansına karşı oynarsın. Uygun bir kayıt yoksa sanal rakip Nova devreye girer. Sözlükte olmayan veya aynı sette tekrarladığın bir tahmin hakkını harcamaz. Süre işlemeye devam eder."
+      },
+      {
+        "heading": "Canlı Düello",
+        "text": "Arkadaş koduyla veya desteklenen iOS cihazlarında QR koduyla arkadaşlık isteği gönder. İsteğin kabul edilince ayrıca düello daveti gönder. Yalnızca davetini kabul eden arkadaşınla oynarsın. Aynı dört kelimeyi çözerken skor, biten setler ve liderin tacı anlık güncellenir. Tahminleriniz birbirinize görünmez."
+      },
+      {
+        "heading": "Süre ve puan",
+        "text": "Her sette 5 tahmin hakkın, her tahminde 60 saniyen var. Kelimeyi bulduğun denemeye göre sırasıyla 100, 80, 60, 40 veya 20 puan alırsın. Bulamazsan ya da süre biterse o setten puan alamazsın."
+      },
+      {
+        "heading": "Yardımcılar",
+        "text": "Anahtar, seçtiğin konumdaki harfi açar. İki Harf en fazla iki harfi gösterir. Ekstra Süre o tahmine 30 saniye ekler. Her yardımcıyı bir sette bir kez kullanabilirsin."
+      },
+      {
+        "heading": "Maçın sonunda",
+        "text": "Toplam puanlar eşitse aktif süresi daha kısa olan kazanır. O da eşitse maç berabere biter. Maç özetinde set puanlarını inceleyebilir, sonucunu paylaşabilir ve arkadaşını rövanşa davet edebilirsin."
+      }
+    ]
+  },
+  "summary": "Örnek maç özeti",
+  "summaryAlt": "Temsili maç özetinde dört setin ayrı puanları, toplam puanlar ve her oyuncunun aktif süresi.",
+  "daily": {
+    "name": "Günün Kelimesi",
+    "title": "Her güne bir kelime.",
+    "intro": "Beş harf, altı tahmin. Acele etmeden çöz, cevabı vermeden sonucunu paylaş.",
+    "alt": "Günün Kelimesi örneğinde beş harfli tahminler ve haftalık damgalar.",
+    "rules": [
+      {
+        "heading": "Günlük seri",
+        "text": "Her gün yeni bir Türkçe kelime gelir. Süre sınırı ve yardımcı olmadan oynar, günlük serini takip edersin."
+      },
+      {
+        "heading": "Üç damga, bir Anahtar",
+        "text": "O gün doğrulanan çözümün için bir damga alırsın. Aynı hafta üç farklı günün kelimesini çözüp üç damga topladığında bir Anahtar kazanırsın. Günlerin art arda gelmesi gerekmez."
+      }
+    ]
+  },
+  "marathon": {
+    "name": "Kelime Maratonu",
+    "title": "Kaç kelimeyi art arda bulabilirsin?",
+    "intro": "Saate bakmana gerek yok. Her doğru kelime serini uzatır. Bir kelimeyi kaçırırsan serin biter, rekorun kalır.",
+    "alt": "Kelime Maratonu Turnuva örneğinde devam eden seri ve rekor yan yana.",
+    "rules": [
+      {
+        "heading": "Turnuva",
+        "text": "Her kelime beş harfli ve her biri için altı tahmin hakkın var. Çevrimiçi Turnuva’da haftanın en uzun kesintisiz serisi sıralamanı belirler."
+      },
+      {
+        "heading": "Antrenman",
+        "text": "İnternet yokken de Antrenman’da oynayabilirsin. Buradaki sonuçların turnuva serini ve sıralamanı etkilemez."
+      }
+    ]
+  },
+  "hunt": {
+    "name": "Harf Avı",
+    "title": "Yedi harften üç kelime çıkar.",
+    "intro": "Taşlara tek tek dokun ya da parmağını harflerin üzerinde gezdir. Üç kelimeyi bulunca durmak zorunda değilsin.",
+    "alt": "Harf Avı başlangıç örneğinde PAMUK’a eklenen L ve O ile yedi taş bir çemberde. Üç kelime kutusu da boş.",
+    "rules": [
+      {
+        "heading": "Yedi taş nasıl seçilir?",
+        "text": "Dünkü Günün Kelimesi uygunsa yanına iki harf eklenir. Diğer günlerde yeni bir yedi harf dizisi gelir. Başlangıç kelimesi sayılmaz."
+      },
+      {
+        "heading": "Çemberden kelime çıkar",
+        "text": "Her gün 4–7 harfli üç farklı kelime ara. Bir kelimede her taşı yalnızca bir kez kullanabilirsin. Beş, altı ve yedi harfli sözcükleri bulduğunda seni özel bir kutlama bekler."
+      }
+    ]
+  },
+  "last": {
+    "name": "Son Hamle",
+    "title": "İki ipucu satırı. İki tahmin.",
+    "intro": "Tahtayı sen devralıyorsun. İlk iki satırı oku, beş harfli kelimeyi en fazla iki tahminde bul.",
+    "alt": "Son Hamle’nin ilk örnek tahtasında iki renkli ipucu satırı, iki boş satır ve yıldız alanı.",
+    "rules": [
+      {
+        "heading": "Cumartesi üç yeni tahta",
+        "text": "Her tahtada ilk tahminde bilirsen 2, ikinci tahminde bilirsen 1 yıldız kazanırsın. Toplam 6 yıldız toplayabilirsin. İlk turun sayılır. Yeniden oynamak skorunu değiştirmez."
+      },
+      {
+        "heading": "Yıldızları karşılaştır",
+        "text": "Davet mesajı veya yedi haneli sonuç koduyla arkadaşınla yıldızlarınızı karşılaştırın. Kod yalnızca skoru taşır. Bu karşılaştırma lig dışıdır ve aynı anda çevrimiçi olmanız gerekmez."
+      }
+    ]
+  },
+  "tutorial": {
+    "lead": "Her renk",
+    "emphasis": "bir ipucu.",
+    "choose": "Örnek seti seç",
+    "turn": "Düello’da 4, 5, 6 ve 7 harfli setleri sırayla oynarsın. Burada istediğin seti deneyebilirsin.",
+    "unit": "harf",
+    "guess": "İlk tahmin",
+    "answer": "Cevap",
+    "question": "Sence hangi kelime?",
+    "reveal": "Cevabı göster",
+    "again": "Yeniden dene",
+    "legend": [
+      "Doğru yer",
+      "Başka yer",
+      "Yok veya fazladan"
+    ],
+    "examples": [
+      {
+        "guess": "LAMA",
+        "answer": "ELMA",
+        "tips": [
+          "M ve sondaki A doğru yerde.",
+          "L kelimede var ama ilk sırada değil.",
+          "Bir A yeter. İlk A fazladan."
+        ]
+      },
+      {
+        "guess": "KİTAP",
+        "answer": "KALEM",
+        "tips": [
+          "K ilk sırada kalmalı.",
+          "A var ama dördüncü sırada değil.",
+          "İ, T ve P bu kelimede yok."
+        ]
+      },
+      {
+        "guess": "BALKON",
+        "answer": "BARDAK",
+        "tips": [
+          "Kelime BA ile başlıyor.",
+          "K harfini başka bir yere taşı.",
+          "L, O ve N harflerini eleyebilirsin."
+        ]
+      },
+      {
+        "guess": "BİLEZİK",
+        "answer": "KELEBEK",
+        "tips": [
+          "L, E ve sondaki K doğru yerde.",
+          "B kelimede var ama ilk sırada değil.",
+          "Noktalı İ ve Z bu kelimede yok."
+        ]
+      }
+    ],
+    "definitions": [
+      "Yeşil harf doğru yerde.",
+      "Turuncu harf kelimede başka bir yerde.",
+      "Gri harf kelimede yok veya fazladan kullanılmış."
+    ]
+  },
+  "how": "nasıl oynanır?"
+}

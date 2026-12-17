@@ -1,0 +1,1017 @@
+{
+  "sourceSHA256": "43f328144ad28982a788fa9c43022ee64dc044aeb6546dbdb3a958a32a1c1f2f",
+  "stage": "local Docker Desktop linux/amd64, staging, 127.0.0.1",
+  "browser": "Chrome, Playwright 1.62.1, Node 24.24.0",
+  "nodeBuild": "22.21.1",
+  "image": "sha256:9c533699687cd5cdde1f83a62913fa978e0cd609c9c14f730d2ebe9cac805f06",
+  "originalTestSHA256": "cd0e498d525193e6e35b1ee8ece528afb8c1b692666e6b1f19d14c431683a9fd",
+  "originalTimeoutMs": 4000,
+  "baseline": {
+    "source": "bf7777875e8a",
+    "lines524to538": {
+      "390": {
+        "opened": 2,
+        "missed": 2
+      },
+      "1440": {
+        "opened": 2,
+        "missed": 2
+      }
+    },
+    "paired": {
+      "fast": {
+        "attempts": 8,
+        "firstOpens": 3,
+        "rows": [
+          {
+            "width": 390,
+            "i": 0,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 2069,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 1,
+            "waitForReady": false,
+            "opened": false,
+            "events": [
+              {
+                "time": 91,
+                "tag": "IMG",
+                "x": 195,
+                "y": 422,
+                "scrollY": 3633,
+                "ready": false,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 2,
+            "waitForReady": false,
+            "opened": false,
+            "events": [
+              {
+                "time": 84,
+                "tag": "IMG",
+                "x": 195,
+                "y": 422,
+                "scrollY": 3633,
+                "ready": false,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 3,
+            "waitForReady": false,
+            "opened": false,
+            "events": [
+              {
+                "time": 96,
+                "tag": "IMG",
+                "x": 195,
+                "y": 422,
+                "scrollY": 3609,
+                "ready": false,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 0,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 134,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 479,
+                "scrollY": 2087,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 1,
+            "waitForReady": false,
+            "opened": false,
+            "events": [
+              {
+                "time": 97,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 479,
+                "scrollY": 2087,
+                "ready": false,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 2,
+            "waitForReady": false,
+            "opened": false,
+            "events": [
+              {
+                "time": 85,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 479,
+                "scrollY": 2087,
+                "ready": false,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 3,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 955,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          }
+        ]
+      },
+      "diagnosticWait": {
+        "attempts": 8,
+        "firstOpens": 8,
+        "rows": [
+          {
+            "width": 390,
+            "i": 4,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 2073,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 5,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 2069,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 6,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 2067,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 7,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 2072,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 4,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 1003,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 5,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 1025,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 6,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 1000,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 7,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 1003,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "candidate": {
+    "lines524to538": {
+      "390": {
+        "opened": 4,
+        "missed": 0
+      },
+      "1440": {
+        "opened": 4,
+        "missed": 0
+      }
+    },
+    "paired": {
+      "fast": {
+        "attempts": 8,
+        "firstOpens": 8,
+        "rows": [
+          {
+            "width": 390,
+            "i": 0,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 2055,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 1,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 2000,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 2,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 2000,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 3,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 2000,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 0,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 1001,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 1,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 983,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 2,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 950,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 3,
+            "waitForReady": false,
+            "opened": true,
+            "events": [
+              {
+                "time": 934,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          }
+        ]
+      },
+      "diagnosticWait": {
+        "attempts": 8,
+        "firstOpens": 8,
+        "rows": [
+          {
+            "width": 390,
+            "i": 4,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 2050,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 5,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 2066,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 6,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 2067,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 390,
+            "i": 7,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 2067,
+                "tag": "IMG",
+                "x": 195,
+                "y": 572,
+                "scrollY": 3459,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 4,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 1000,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 5,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 1017,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 6,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 1000,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          },
+          {
+            "width": 1440,
+            "i": 7,
+            "waitForReady": true,
+            "opened": true,
+            "events": [
+              {
+                "time": 1018,
+                "tag": "IMG",
+                "x": 1185,
+                "y": 824,
+                "scrollY": 1628,
+                "ready": true,
+                "focus": "",
+                "hit": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "wodue": {
+      "firstOpens": 64,
+      "trustedClickCountPerCase": 1,
+      "decodedImages": 64,
+      "escapeFocusReturns": 64,
+      "cases": [
+        "1 390 tr support fast click OK",
+        "2 390 tr support fast click OK",
+        "3 390 tr support fast tap OK",
+        "4 390 tr support fast Enter OK",
+        "5 390 tr support held scripts click OK",
+        "6 390 tr support held scripts click OK",
+        "7 390 tr support held scripts tap OK",
+        "8 390 tr support held scripts Space OK",
+        "9 390 tr direct fast click OK",
+        "10 390 tr direct fast click OK",
+        "11 390 tr direct fast tap OK",
+        "12 390 tr direct fast Enter OK",
+        "13 390 tr direct held scripts click OK",
+        "14 390 tr direct held scripts click OK",
+        "15 390 tr direct held scripts tap OK",
+        "16 390 tr direct held scripts Space OK",
+        "17 390 en support fast click OK",
+        "18 390 en support fast click OK",
+        "19 390 en support fast tap OK",
+        "20 390 en support fast Enter OK",
+        "21 390 en support held scripts click OK",
+        "22 390 en support held scripts click OK",
+        "23 390 en support held scripts tap OK",
+        "24 390 en support held scripts Space OK",
+        "25 390 en direct fast click OK",
+        "26 390 en direct fast click OK",
+        "27 390 en direct fast tap OK",
+        "28 390 en direct fast Enter OK",
+        "29 390 en direct held scripts click OK",
+        "30 390 en direct held scripts click OK",
+        "31 390 en direct held scripts tap OK",
+        "32 390 en direct held scripts Space OK",
+        "33 1440 tr support fast click OK",
+        "34 1440 tr support fast click OK",
+        "35 1440 tr support fast click OK",
+        "36 1440 tr support fast Enter OK",
+        "37 1440 tr support held scripts click OK",
+        "38 1440 tr support held scripts click OK",
+        "39 1440 tr support held scripts click OK",
+        "40 1440 tr support held scripts Space OK",
+        "41 1440 tr direct fast click OK",
+        "42 1440 tr direct fast click OK",
+        "43 1440 tr direct fast click OK",
+        "44 1440 tr direct fast Enter OK",
+        "45 1440 tr direct held scripts click OK",
+        "46 1440 tr direct held scripts click OK",
+        "47 1440 tr direct held scripts click OK",
+        "48 1440 tr direct held scripts Space OK",
+        "49 1440 en support fast click OK",
+        "50 1440 en support fast click OK",
+        "51 1440 en support fast click OK",
+        "52 1440 en support fast Enter OK",
+        "53 1440 en support held scripts click OK",
+        "54 1440 en support held scripts click OK",
+        "55 1440 en support held scripts click OK",
+        "56 1440 en support held scripts Space OK",
+        "57 1440 en direct fast click OK",
+        "58 1440 en direct fast click OK",
+        "59 1440 en direct fast click OK",
+        "60 1440 en direct fast Enter OK",
+        "61 1440 en direct held scripts click OK",
+        "62 1440 en direct held scripts click OK",
+        "63 1440 en direct held scripts click OK",
+        "64 1440 en direct held scripts Space OK"
+      ]
+    },
+    "wodue,solitaire-friends": {
+      "firstOpens": 64,
+      "trustedClickCountPerCase": 1,
+      "decodedImages": 64,
+      "escapeFocusReturns": 64,
+      "cases": [
+        "1 390 tr support fast click OK",
+        "2 390 tr support fast click OK",
+        "3 390 tr support fast tap OK",
+        "4 390 tr support fast Enter OK",
+        "5 390 tr support held scripts click OK",
+        "6 390 tr support held scripts click OK",
+        "7 390 tr support held scripts tap OK",
+        "8 390 tr support held scripts Space OK",
+        "9 390 tr direct fast click OK",
+        "10 390 tr direct fast click OK",
+        "11 390 tr direct fast tap OK",
+        "12 390 tr direct fast Enter OK",
+        "13 390 tr direct held scripts click OK",
+        "14 390 tr direct held scripts click OK",
+        "15 390 tr direct held scripts tap OK",
+        "16 390 tr direct held scripts Space OK",
+        "17 390 en support fast click OK",
+        "18 390 en support fast click OK",
+        "19 390 en support fast tap OK",
+        "20 390 en support fast Enter OK",
+        "21 390 en support held scripts click OK",
+        "22 390 en support held scripts click OK",
+        "23 390 en support held scripts tap OK",
+        "24 390 en support held scripts Space OK",
+        "25 390 en direct fast click OK",
+        "26 390 en direct fast click OK",
+        "27 390 en direct fast tap OK",
+        "28 390 en direct fast Enter OK",
+        "29 390 en direct held scripts click OK",
+        "30 390 en direct held scripts click OK",
+        "31 390 en direct held scripts tap OK",
+        "32 390 en direct held scripts Space OK",
+        "33 1440 tr support fast click OK",
+        "34 1440 tr support fast click OK",
+        "35 1440 tr support fast click OK",
+        "36 1440 tr support fast Enter OK",
+        "37 1440 tr support held scripts click OK",
+        "38 1440 tr support held scripts click OK",
+        "39 1440 tr support held scripts click OK",
+        "40 1440 tr support held scripts Space OK",
+        "41 1440 tr direct fast click OK",
+        "42 1440 tr direct fast click OK",
+        "43 1440 tr direct fast click OK",
+        "44 1440 tr direct fast Enter OK",
+        "45 1440 tr direct held scripts click OK",
+        "46 1440 tr direct held scripts click OK",
+        "47 1440 tr direct held scripts click OK",
+        "48 1440 tr direct held scripts Space OK",
+        "49 1440 en support fast click OK",
+        "50 1440 en support fast click OK",
+        "51 1440 en support fast click OK",
+        "52 1440 en support fast Enter OK",
+        "53 1440 en support held scripts click OK",
+        "54 1440 en support held scripts click OK",
+        "55 1440 en support held scripts click OK",
+        "56 1440 en support held scripts Space OK",
+        "57 1440 en direct fast click OK",
+        "58 1440 en direct fast click OK",
+        "59 1440 en direct fast click OK",
+        "60 1440 en direct fast Enter OK",
+        "61 1440 en direct held scripts click OK",
+        "62 1440 en direct held scripts click OK",
+        "63 1440 en direct held scripts click OK",
+        "64 1440 en direct held scripts Space OK"
+      ]
+    }
+  },
+  "testOutput": {
+    "merged/game": [
+      "ℹ tests 14",
+      "ℹ suites 0",
+      "ℹ pass 14",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 93.07175"
+    ],
+    "merged/sites": [
+      "Next 93 passed"
+    ],
+    "merged/solitaire": [
+      "C5-C OK: product, portfolio, 8 legal variants, exclusions, 16 static images"
+    ],
+    "merged/routes": [
+      "108 empty 404 responses, no redirect or HTML",
+      "9 allowed paths, GET/HEAD only, noindex",
+      "Main site, Kanvra, legacy game pages and redirects OK in both languages",
+      "12 WoDue document checks passed on product and legacy hosts"
+    ],
+    "merged/main": [
+      "[",
+      "  {",
+      "    \"check\": \"/\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/apps/kanvra\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/apps/kanvra/support\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/apps/kanvra/privacy\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/games/solitaire-friends\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/games/solitaire-friends/support\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/games/solitaire-friends/privacy\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/wodue\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/wodue/support\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/wodue/privacy\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/wodue/privacy?lang=tr\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/wodue/delete-account?lang=tr\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/wodue/delete-account?lang=en\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/games/wodue?lang=tr&ref=web%2Bcheck\",",
+      "    \"passed\": true,",
+      "    \"status\": 308",
+      "  },",
+      "  {",
+      "    \"check\": \"/games/wodue/support?lang=tr&ref=web%2Bcheck\",",
+      "    \"passed\": true,",
+      "    \"status\": 308",
+      "  },",
+      "  {",
+      "    \"check\": \"/games/wodue/privacy?lang=tr&ref=web%2Bcheck\",",
+      "    \"passed\": true,",
+      "    \"status\": 308",
+      "  },",
+      "  {",
+      "    \"check\": \"/opengraph-image\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/apps/kanvra/opengraph-image\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/games/solitaire-friends/opengraph-image\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/app-ads.txt\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/robots.txt\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/llms.txt\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/sitemap.xml\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/brand/favicon-light.png\",",
+      "    \"passed\": true,",
+      "    \"status\": 200",
+      "  },",
+      "  {",
+      "    \"check\": \"/__kadirkasim_missing_page_check__\",",
+      "    \"passed\": true,",
+      "    \"status\": 404",
+      "  }",
+      "]"
+    ],
+    "merged/wodue": [
+      "390 tr {\"lang\":\"tr\",\"dims\":[390,8729],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "390 en {\"lang\":\"en\",\"dims\":[390,8807],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "1440 tr {\"lang\":\"tr\",\"dims\":[1440,6609],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "1440 en {\"lang\":\"en\",\"dims\":[1440,6652],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "320 tr {\"lang\":\"tr\",\"dims\":[320,8777],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "320 en {\"lang\":\"en\",\"dims\":[320,8752],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "768 tr {\"lang\":\"tr\",\"dims\":[768,7259],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "768 en {\"lang\":\"en\",\"dims\":[768,7321],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "1280 tr {\"lang\":\"tr\",\"dims\":[1280,6456],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "1280 en {\"lang\":\"en\",\"dims\":[1280,6483],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "Interactions OK 390 tr",
+      "Interactions OK 390 en",
+      "Interactions OK 1440 tr",
+      "Interactions OK 1440 en",
+      "Documents OK 320",
+      "Documents OK 390",
+      "Documents OK 768",
+      "Documents OK 1280",
+      "Documents OK 1440",
+      "Extra layouts OK 320",
+      "Extra layouts OK 768",
+      "Link clicks checked 304 + keyboard skip and locale on every page"
+    ],
+    "merged/wodue-motion": [
+      "Motion, pause, resume, off-screen pause and reduced motion passed 320 TR + EN",
+      "Motion, pause, resume, off-screen pause and reduced motion passed 390 TR + EN",
+      "Motion, pause, resume, off-screen pause and reduced motion passed 768 TR + EN",
+      "Motion, pause, resume, off-screen pause and reduced motion passed 1280 TR + EN",
+      "Motion, pause, resume, off-screen pause and reduced motion passed 1440 TR + EN"
+    ],
+    "merged/wodue-demo": [
+      "Browser demo checks passed 390 TR + EN",
+      "Browser demo checks passed 1440 TR + EN",
+      "Browser demo checks passed 320 TR + EN",
+      "Browser demo checks passed 768 TR + EN",
+      "Browser demo checks passed 1280 TR + EN"
+    ],
+    "single/one": [
+      "disabled solitaire.kadirkasim.com 7 OK"
+    ],
+    "single/wodue": [
+      "390 tr {\"lang\":\"tr\",\"dims\":[390,8729],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "390 en {\"lang\":\"en\",\"dims\":[390,8807],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "1440 tr {\"lang\":\"tr\",\"dims\":[1440,6609],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "1440 en {\"lang\":\"en\",\"dims\":[1440,6652],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "320 tr {\"lang\":\"tr\",\"dims\":[320,8777],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "320 en {\"lang\":\"en\",\"dims\":[320,8752],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "768 tr {\"lang\":\"tr\",\"dims\":[768,7259],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "768 en {\"lang\":\"en\",\"dims\":[768,7321],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "1280 tr {\"lang\":\"tr\",\"dims\":[1280,6456],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "1280 en {\"lang\":\"en\",\"dims\":[1280,6483],\"bad\":[],\"targets\":[],\"overlap\":[]}",
+      "Interactions OK 390 tr",
+      "Interactions OK 390 en",
+      "Interactions OK 1440 tr",
+      "Interactions OK 1440 en",
+      "Documents OK 320",
+      "Documents OK 390",
+      "Documents OK 768",
+      "Documents OK 1280",
+      "Documents OK 1440",
+      "Extra layouts OK 320",
+      "Extra layouts OK 768",
+      "Link clicks checked 304 + keyboard skip and locale on every page"
+    ],
+    "isolate/other": [
+      "disabled wodue.kadirkasim.com 7 OK"
+    ],
+    "extras/extra": [
+      "TR default, rules, duel KEDİ +100, lazy JS x1 SHA, Turkish Q + large keys OK",
+      "marathon OK",
+      "daily OK",
+      "last OK",
+      "hunt OK, no game request",
+      "support → zoom OK",
+      "reduced motion, pause, resume, EN saved, language priority, App Store all OK"
+    ],
+    "extras/legacy": [
+      "320 6 2 []",
+      "390 12 2 []",
+      "1440 18 2 []"
+    ]
+  }
+}

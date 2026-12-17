@@ -1,100 +1,138 @@
 ---
 title: WoDue
-updated: "2026-11-21"
+updated: "2026-12-16"
 metaDescription: >-
-  WoDue gizlilik politikası: oyunun sunucuda tuttuğu bilgiler, diğer oyuncuların gördükleri, satın almalar, bildirimler, reklam izinleri ve hesap silme.
+  WoDue gizlilik politikası. Cihazında ve sunucuda hangi bilgilerin tutulduğunu, reklam tercihlerini nasıl değiştireceğini ve hesabını nasıl sileceğini öğren.
 lead: >-
-  WoDue, Kadir Kasim’in geliştirdiği Türkçe bir kelime oyunudur. Bu politika WoDue oyununu ve sunucusunu kapsar.
+  Kadir Kasim’in geliştirdiği WoDue, Türkçe kelime oyunlarını bir araya getirir. Bu politika oyunda, oyun sunucusunda ve WoDue ürün sitesinde bilgilerin nasıl işlendiğini açıklar.
 sections:
   - title: Hesabın
     paragraphs:
       - >-
-        WoDue çevrim içi bir oyundur. Oyunu ilk açtığında sunucu senin için bir oyuncu hesabı oluşturur; misafir olarak oynasan ve hiç e-posta eklemesen de bu hesap vardır.
+        Misafir olarak başlayabilirsin. Oyun sunucuya ilk kez bağlandığında misafir hesabına bir oyuncu kimliği atanır. Bazı oyunları çevrimdışı da oynayabilirsin.
       - >-
-        İstersen bir e-posta adresi bağlayabilirsin. Adresi doğrulamak ve daha sonra hesabını başka bir cihazda geri yüklemek için bu adrese tek kullanımlık kod göndeririz. WoDue parola istemez; Apple veya Google ile giriş yoktur.
-  - title: E-posta kullanım sınırımız
+        Hesabına başka bir cihazdan erişebilmek için istersen e-posta adresini bağlayabilirsin. Adresini doğrularken ve yeniden giriş yaparken sana tek kullanımlık kod göndeririz. E-postayla giriş için parola gerekmez.
+  - title: E-postanı nasıl kullanırız?
     paragraphs:
       - >-
-        E-posta adresini yalnız hesabını bağlamak, doğrulamak, hesabına giriş veya kurtarma sağlamak ve bu işlemlerle ilgili destek için kullanırız. Adresini satmayız, reklam ortaklarına vermeyiz ve pazarlama listesine eklemeyiz. ATT izni vermen bu sınırı değiştirmez.
+        E-posta adresini hesabına bağladığında bu adresi yalnızca doğrulama, giriş, hesap kurtarma ve bu işlemlerle ilgili destek için kullanırız. Adresini satmayız, reklam ortaklarına vermeyiz ve pazarlama listesine eklemeyiz.
       - >-
-        Giriş kodunu iletmek için Amazon SES alıcı adresini işler. Barındırma ve özel yedekleme sağlayıcıları da hizmetin gerektirdiği hesap kayıtlarını WoDue adına saklayabilir. Bu nedenle “e-posta hiçbir üçüncü tarafça işlenmez” taahhüdü vermeyiz; bu altyapı kullanımı reklam amacıyla paylaşım değildir.
-  - title: Sunucuda tutulanlar
+        Amazon SES, giriş kodunu göndermek için alıcı adresini işler. Barındırma ve yedekleme sağlayıcıları da hizmet için gerekli hesap kayıtlarını WoDue adına saklayabilir. Destek için bize yazarsan adresini ve paylaştığın bilgileri talebini incelemek ve yanıtlamak için kullanırız.
+  - title: Sunucuda hangi bilgiler tutulur?
     paragraphs:
-      - "Oyunun çalışması için sunucu hesabınla birlikte şunları tutar:"
+      - >-
+        Kullandığın özelliklere göre hesabınla birlikte şu bilgiler işlenir.
     items:
-      - Oyuncu kimliğin ve oturum bilgilerin.
-      - Seçtiğin görünen ad ve avatar.
-      - Bağladıysan e-posta adresin ve doğrulama için yapılan kod istekleri.
-      - Oyun ilerlemen, maç sonuçların, puanların ve maç süreleri.
-      - Lig sıralaman, lig puanların ve rozetlerin.
-      - Arkadaşların, arkadaşlık istekleri, arkadaş kodları ve maç davetleri.
-      - Sahip olduğun bonuslar ve ipuçları, bunları nasıl kullandığın.
-      - Satın almaları doğrulamak için kullanılan kayıtlar.
-      - Bildirimlere izin verdiysen cihaz bildirim anahtarı (token).
+      - Oyuncu kimliğin, oturum bilgilerin, görünen adın ve avatarın.
+      - Bağladıysan e-posta adresin ve doğrulama kodu isteklerin.
+      - Çevrimiçi maçlardaki tahminlerin, sonuçların, puanların ve sürelerin.
+      - Günün Kelimesi’nde sunucuya gönderilen tahminler, deneme sayısı, tarih ve sonuç.
+      - Kelime Maratonu Turnuvası’nda gönderdiğin tahminler, tahta durumu, serin ve haftalık rekorun.
+      - Lig derecelerin, puanların, rozetlerin, damgaların ve ödüllerin.
+      - Arkadaşlıkların, arkadaşlık isteklerin, arkadaş kodun ve maç davetleri.
+      - Satın alma ve iade doğrulama kayıtları, yardımcıların ve bunların kullanımı.
+      - Bildirimlere izin verdiysen cihazının bildirim anahtarı.
     after:
       - >-
-        Uygulama, sorunsuz çalışmak için bu bilgilerin bir kısmının kopyasını cihazında da tutabilir. Her çevrim içi hizmette olduğu gibi sunucu ve sınır (edge) katmanı, oyunu sunmak ve kötüye kullanıma karşı korumak için IP adresin gibi teknik bağlantı bilgilerini işler; hata veya güvenlik olaylarında teknik günlükler IP adresi, istek üst verileri, durum kodu ve süre bilgilerini çerez gibi hassas değerler maskelenmiş olarak kaydedebilir.
-  - title: Ne için kullanılır
+        Sunucu, bağlantıyı kurmak ve kötüye kullanımı önlemek için IP adresin gibi teknik bilgileri işler. Hata ve güvenlik günlüklerinde IP adresi, istekle ilgili teknik bilgiler, durum kodu ve işlem süresi yer alabilir.
+  - title: Cihazında kalan ilerleme
     paragraphs:
       - >-
-        Bu bilgiler hesabını ve maçlarını yürütmek, ligleri ve arkadaş listelerini tutmak, e-postanla giriş yaptığında hesabını geri yüklemek, satın aldığın veya kazandığın hakları vermek, izin verdiğin bildirimleri göndermek, oyunu geliştirmek, hizmeti güvende tutmak ve destek taleplerini yanıtlamak için kullanılır. Hesap e-postan satılmaz ve reklam hedeflemesi için kullanılmaz. Reklam SDK’larının işlediği teknik veriler ve izinlerin aşağıdaki reklam bölümünde ayrıca açıklanır.
-  - title: Diğer oyuncuların gördükleri
+        Kelime Defteri’ndeki sözcükler ve tekrar listen, Harf Avı’nda bulduğun kelimeler, Son Hamle tahtaların ve Maraton Antrenmanı ilerlemen bu cihazdaki profiline kaydedilir. Başka bir cihazda aynı hesaba giriş yaptığında bu kayıtlar otomatik olarak taşınmaz.
+      - >-
+        Oyun bazı bilgileri ve gönderilmeyi bekleyen sonuçları da cihazında tutar. Örneğin Günün Kelimesi’ni çevrimdışı tamamlarsan bağlantı kurulduğunda oyun sonucu ve tahminlerini sunucuya göndermeyi dener.
+  - title: Bu bilgileri nasıl kullanırız?
     paragraphs:
       - >-
-        Diğer oyuncular görünen adını, avatarını ve sonuçlar, sıralamalar gibi maç ve lig bilgilerini görebilir. E-posta adresin diğer oyunculara asla gösterilmez.
+        Hesabını ve maçlarını yönetmek, ilerlemeni kaydetmek, sıralamaları oluşturmak, arkadaşlarınla oynamanı sağlamak ve kazandığın ya da satın aldığın hakları teslim etmek için bu bilgileri kullanırız. Ayrıca izin verdiğin bildirimleri gönderir, destek taleplerini yanıtlar ve hizmeti koruruz.
+      - >-
+        Oyunu geliştirmek ve sorunları çözmek için maç sayısı ve süresi, tahminler, ilerleme, satın almalar ve ödül kullanımı gibi kayıtları inceleriz. Raporlar tek bir oyuncu hesabıyla ilişkili bilgiler de içerebilir. Bu kayıtları satmayız veya reklam hedeflemesinde kullanmayız.
+  - title: Diğer oyuncular ne görebilir?
+    paragraphs:
+      - >-
+        Diğer oyuncular görünen adını, avatarını, maç sonuçlarını ve lig dereceni görebilir. Klasik Düello’da kayıtlı performansın başka bir oyuncuya rakip olarak gösterilebilir. Hesap e-postan diğer oyunculara gösterilmez.
+      - >-
+        Son Hamle’nin yedi haneli kodu sonuç karşılaştırmak içindir. Tam davet mesajını paylaşırsan alıcı skorunun yanında görünen adını, avatar numaranı ve varsa arkadaş kodunu da görebilir.
+      - >-
+        Desteklenen iOS cihazlarında arkadaş eklemek için QR kodu okutmayı seçersen oyunun kameraya erişmesi gerekir. Görüntü cihazında işlenir ve kaydedilmez. İstersen arkadaş kodunu elle girebilirsin.
   - title: Satın almalar
     paragraphs:
       - >-
-        Satın almalar Apple tarafından App Store üzerinden işlenir. WoDue ödeme kartı bilgilerini hiçbir zaman almaz; doğrudan web mağazası (D2C/Webshop) veya Unity Authentication oyuncu hesabı kullanılmaz. Satın aldığını verebilmek için sunucu, Apple’ın sağladığı işlem bilgisini doğrular ve sonucu hesabına kaydeder.
+        iPhone ve iPad’de ödemeyi Apple, App Store üzerinden işler. WoDue ödeme kartı bilgilerini almaz. Sunucu mağazanın ilettiği işlem bilgilerini doğrular, satın aldığın hakları hesabına ekler ve aynı işlem için ikinci kez teslimat yapılmasını önler.
       - >-
-        Beta süresince Apple’ın test (sandbox) satın almalarından gelen haklar, gerçek satın alınmış haklardan ayrı tutulur. Hesabın ve ilerlemen her iki durumda da aynıdır.
+        Oyun içi satın almalarda Unity In-App Purchasing (Unity IAP) kullanılır. Unity ürün, fiyat ve işlem bilgilerini, kurulum, oturum ve satıcı kimliklerini (iOS’ta IDFV), cihaz modelini, uygulama ve işletim sistemi sürümlerini, dil ve bölge ayarlarını işleyebilir. IP adresinden yaklaşık ülke bilgisi çıkarabilir. Bu bilgiler işlemleri doğrulama, yinelenen teslimatları önleme, gelir raporlama ve tanılama için kullanılır.
   - title: Bildirimler
     paragraphs:
       - >-
-        Bildirimlere izin verirsen uygulama, cihazının bildirim anahtarını sunucuya gönderir; böylece örneğin davetler veya sonuçlar için Apple’ın bildirim hizmeti üzerinden haber verilebilir. Bildirimleri istediğin zaman cihazının Ayarlar bölümünden kapatabilirsin.
-  - title: Reklam ve analitik
+        İzin verirsen oyun, davet ve sonuç bildirimleri için cihazının bildirim anahtarını sunucuya gönderir. iOS’ta bildirimler Apple’ın bildirim hizmetiyle iletilir. Bildirimleri cihazında Ayarlar › Bildirimler › WoDue bölümünden kapatabilirsin.
+  - title: Reklamlar ve tercihlerin
     paragraphs:
       - >-
-        Birinci taraf ürün analizi olarak geliştirici, sunucuda zaten tutulan kayıtları kendi yönetim panelinde inceler. Oynanan maç sayısı ve süresi, oyun ilerlemesi, tercih edilen satın alma paketleri ile bonus ve ödül kullanımı oyunu geliştirmek ve destek sağlamak amacıyla analiz edilir. Bu inceleme hesaba bağlı kayıtlardan üretilen raporları içerebilir; yalnızca toplu veya tamamen anonim verilerle sınırlı değildir. Bu veriler satılmaz ve reklam hedeflemesi için kullanılmaz.
+        WoDue, reklamları Unity LevelPlay üzerinden Unity Ads ile sunar. Unity Ad Quality reklam kalitesi ve tanılama için kullanılır. Google User Messaging Platform (UMP), gerektiğinde gizlilik seçeneklerini gösterir ve tercihlerini yönetir. Bu seçenekler cihazında sunuluyorsa oyunda Ayarlar › Reklam tercihleri bölümünden kararını değiştirebilirsin.
       - >-
-        Buna ek olarak uygulama, App Store satın alma akışını yürütmek için Unity In-App Purchasing (Unity IAP 5.4) bileşenini kullanır. Mağaza ve satın alma işlemleri sırasında Unity IAP SDK’sı; satın alma/sipariş olaylarını ve ürün bilgilerini, oturum, kurulum ve satıcı kimliklerini (iOS IDFV dahil), cihaz modeli ile işletim sistemi/uygulama sürümlerini ve cihaz dil/yerel ayar ile mağaza para birimi/bölge yapılandırmasını satın alma hizmetinin çalışması, sipariş uzlaştırma, analitik ve hata tanılama amacıyla Unity’ye iletir. Ödeme kartı bilgisi veya GPS/fiziksel cihaz konumu toplanmaz; dil ve mağaza bölgesi/para birimi fiziksel konum kanıtı değil, yapılandırma bilgisidir.
+        Reklamların gösterilmesi ve kişiselleştirilmesi bölgeye, geçerli izinlere ve tercihlerine bağlıdır. iOS’ta diğer şirketlerin uygulama ve sitelerindeki etkinliğinin izlenmesi ve reklam kimliğine (IDFA) erişim için ayrıca Apple’ın takip izni gerekir. Takip iznini iOS ayarlarında değiştirebilirsin. İzin vermesen de oynayabilirsin.
       - >-
-        WoDue, Unity LevelPlay aracılığıyla Unity Ads reklamlarını sunar. Reklam kalitesi ve tanılama için Unity Ad Quality bileşeni de pakette bulunur. Uygulama reklam taleplerini kişiselleştirilmemiş reklam ayarıyla gönderir. iOS’ta uygulamalar arası takip ve reklam kimliği (IDFA) kullanımı için ayrıca Apple’ın takip izni istenir; reklam SDK’sı bu karar alınmadan başlatılmaz. Takip iznini reddetmen oyunu engellemez; uygun reklam bulunduğunda desteklenen takipsiz reklamlar sunulabilir. Takip tercihini iOS Ayarlar bölümünden yönetebilirsin. Kişiselleştirilmemiş reklam ayarı, hiçbir teknik verinin işlenmediği veya tüm verilerin anonim olduğu anlamına gelmez.
+        Reklam hizmetleri, verilen izinlere göre reklam kimliklerini, gösterimleri, etkileşimleri, cihaz ve bağlantı bilgilerini, performans verilerini ve IP adresinden çıkarılan yaklaşık ülke veya bölge bilgisini işleyebilir. Bunlar reklam sunumu, sıklık yönetimi, ölçüm, tanılama ve sahteciliği önleme için kullanılır. WoDue GPS konum izni istemez.
       - >-
-        Reklam hizmetleri; reklam kimlikleri, görüntüleme ve etkileşim olayları, cihaz ve bağlantı bilgileri, performans verileri ve IP adresinden çıkarılan yaklaşık ülke/bölge bilgisini reklam sunumu ve ölçümü için işleyebilir. GPS konum izni istemeyiz. Ayrıntılar Unity’nin reklam gizlilik açıklamasında yer alır: https://unity.com/legal/game-player-and-app-user-privacy-policy. WoDue hesap e-postanı veya e-postandan türetilmiş bir kimliği reklam SDK’larına göndermez. Reklam ödüllerini hesabına işlemek için sunucunun ürettiği ayrı, rastgele bir reklam kullanıcı kimliği kullanılır; bu kimlik tamamen anonim değildir.
+        Hesap e-postanı veya bu adresten türetilmiş bir kimliği reklam sağlayıcılarına göndermeyiz. Ödüllü videolarda ödülü doğru hesaba vermek için sunucunun oluşturduğu ayrı, rastgele bir reklam kullanıcı kimliği kullanılır. Bu kimlik hesabınla ilişkilendirilebilir.
+  - title: WoDue ürün sitesi
+    paragraphs:
       - >-
-        Bu web sitesinin, site alt bilgisinde açıklanan kendi anonim sayfa analitiği vardır. Bu, oyundan ayrıdır ve oyun verilerini içermez.
+        wodue.kadirkasim.com üzerindeki tanıtım sayfalarında dili değiştirdiğinde tarayıcına dil tercihini bir yıl boyunca saklayan bir çerez kaydedilir. Tarayıcı ayarlarından bu çerezi silebilirsin. Örnek turlar sayfanın belleğinde çalışır. Seçtiğin harfler oyun hesabına gönderilmez ve sayfayı yenilediğinde örnek tur sıfırlanır.
   - title: Hizmet sağlayıcılar
     paragraphs:
-      - "WoDue, hizmeti yürütmek için az sayıda sağlayıcıya dayanır:"
+      - >-
+        Hizmeti sunmak için aşağıdaki sağlayıcılardan yararlanırız.
     items:
-      - Oyun sunucusu ve veritabanı için bir barındırma sağlayıcısı.
-      - Tek kullanımlık e-posta kodlarını göndermek için Amazon Web Services (Amazon SES).
-      - App Store satın almaları ve bildirimler için Apple.
-      - Uygulama içi satın alma altyapısı, sipariş uzlaştırma ve satın alma telemetrisi/tanılama için Unity Technologies (Unity In-App Purchasing SDK — https://unity.com/legal/game-player-and-app-user-privacy-policy ve https://docs.unity.com/en-us/iap/privacy-and-consent/overview).
-      - Reklam sunumu ve ölçümü için Unity LevelPlay ve Unity Ads; reklam kalitesi ve tanılama bileşeni Unity Ad Quality.
-      - Oyun veritabanının özel yedek kopyalarını ve kurtarma sırasında kullanılan ayrı sınırlı silme kayıtlarını saklamak için Backblaze (B2).
+      - Oyun sunucusu ve veritabanı için barındırma sağlayıcısı.
+      - Giriş kodlarını iletmek için Amazon Web Services (Amazon SES).
+      - iOS satın almaları ve bildirimleri için Apple.
+      - Gizlilik tercihlerini yönetmek için Google UMP ve varsa Google Play işlemlerinin doğrulanması için Google Play.
+      - Satın alma, reklam sunumu, ölçüm ve tanılama için Unity IAP, Unity LevelPlay, Unity Ads ve Unity Ad Quality.
+      - Özel veritabanı yedekleri ve geri yüklemede kullanılan sınırlı silme kayıtları için Backblaze B2.
     after:
       - >-
-        Barındırma, e-posta (Amazon SES) ve yedekleme (Backblaze B2) sağlayıcıları verileri yalnız WoDue adına ilgili altyapı hizmetini sunmak için işler. Apple, App Store satın almalarını ve bildirim altyapısını kendi koşulları kapsamında yürütür. Unity ise özelliğe ve veri türüne göre geliştirici adına hizmet sağlayıcı (veri işleyen) olarak veya güvenlik, dolandırıcılık önleme, faturalama ve SDK analitiği/hizmet iyileştirmesi gibi amaçlarla kendi gizlilik politikası kapsamında bağımsız veri sorumlusu olarak hareket edebilir.
+        Barındırma, e-posta ve yedekleme sağlayıcıları bu hizmetler için verileri WoDue adına işler. Apple ve Google mağaza işlemlerini kendi koşulları kapsamında yürütür. Unity, hizmete ve verinin türüne göre geliştirici adına veri işleyebilir veya güvenlik, sahteciliği önleme, faturalama ve hizmet geliştirme gibi amaçlarla bağımsız veri sorumlusu olarak hareket edebilir.
   - title: Güvenlik
     paragraphs:
       - >-
-        Uygulama sunucuyla şifreli (HTTPS) bağlantı üzerinden konuşur. Sunucuya ve yedeklere erişim geliştiriciyle sınırlıdır. Yedekler özel olarak saklanır. Hiçbir sistem kusursuz güvenli değildir; verilerini korumak için çalışırız.
-  - title: Saklama ve silme
+        Uygulama sunucuyla şifreli (HTTPS) bağlantı üzerinden konuşur. Sunucuya ve özel yedeklere erişim sınırlıdır. Hiçbir sistem kusursuz güvenli değildir; verilerini korumak için çalışırız.
+  - title: Hesabını nasıl silersin?
     paragraphs:
       - >-
-        Hesap bilgileri hesabın var olduğu sürece tutulur. Oyunda Ayarlar › Hesabım › Hesabı sil yolundan silme isteği gönderebilirsin. İşlem tamamlanırken hesaba erişim kısıtlanır. Silme güvenli biçimde tamamlanamazsa yeniden denenmek üzere beklemede kalır.
+        Oyunda Profil › Hesabım › Hesabı sil yolunu izle. Hesabım ekranını Ayarlar’dan da açabilirsin. Önce “Devam”, ardından “Hesabımı sil” düğmesine dokun. Bu işlem geri alınamaz. Misafir hesabını da oyun içinden silebilirsin. Hesabına erişemiyorsan {email} adresine yaz.
       - >-
-        Silme tamamlandığında e-posta bağlantın ve hesap kurtarma kayıtların, oturumların, arkadaşların, davetlerin, bildirim anahtarların, görünen adın, avatarın ve arkadaş kodun kaldırılır. Kişisel maç geçmişin silinir ve açık maçların kapatılır. Diğer oyuncular ortak maç sonuçlarını ve lig kayıtlarını eski adın veya avatarın olmadan “Eski oyuncu” adıyla görmeye devam edebilir.
+        Hesap bilgilerini hesabın açık olduğu sürece tutarız. Silme isteği işlenirken hesaba erişim kısıtlanır. İşlem güvenli şekilde tamamlanamazsa yeniden denenmek üzere beklemede kalır.
       - >-
-        Satın alma, bonus, lig ve ortak maç kayıtları; işlemlerin bütünlüğünü ve diğer oyuncuların kayıtlarını korumak için kapalı oyuncu kimliğine bağlı kalabilir. Bu kimlikler tamamen anonim veri değildir. Eski bir yedekten hesabın geri gelmesini önlemek için oyuncu kimliği ve silme zamanı gibi sınırlı bilgiler içeren ayrı bir silme kaydı tutulur. Bu kaydın otomatik son kullanma süresi yoktur; geri yükleme güvenliği için saklanır.
+        Silme tamamlandığında hesabına bağlı e-posta adresi, kurtarma bilgileri, oturumlar, arkadaşlıklar, açık davetler, bildirim anahtarları, görünen ad, avatar ve arkadaş kodu kaldırılır. Açık maçlar kapatılır. Kişisel maç geçmişin, günlük sonuçların, Maraton tahtaların ve hesabına bağlı satın alma, bakiye ve yardımcı kullanım ayrıntıların silinir.
       - >-
-        Planlı veritabanı yedekleri normalde 30 gün sonra temizlenir. Yakın tarihli doğrulanmış bir yedek bulunmazsa temizlik ertelenir ve bu süre uzayabilir. Elle alınan, yayın öncesi ve doğrulama yedekleri ayrı yönetilir; otomatik 30 günlük temizliğe dahil değildir. Hesap silindikten sonra yedekler tek tek düzenlenmez; geri yüklenen veritabanı kullanılmadan önce tamamlanmış silme işlemleri yeniden uygulanır.
+        Oyun silme işleminin tamamlandığını doğruladığında o cihazdaki ilgili profilin yerel oyun kayıtlarını da temizler. Başka bir cihaz çevrimdışıysa oradaki kayıtlar hemen temizlenmeyebilir.
+  - title: Silme sonrasında hangi kayıtlar kalabilir?
+    paragraphs:
       - >-
-        Sunucu ve sınır (edge) hata günlükleri zamana bağlı garantili bir silme süresiyle değil, dosya boyutuna göre (3 × 10 MB döngüsel kayıt) yenilenir; bu nedenle bir teknik günlük kaydının ne kadar sürede üzerine yazılacağı trafik ve hata yoğunluğuna bağlıdır. Hesap silme işlemi, daha önce yazılmış teknik günlük satırlarını veya mevcut yedek dosyalarını tek tek temizlemez. Unity’nin resmi IAP gizlilik belgelerine göre Unity kendi servis günlüklerini 90 güne kadar saklar; bu süre Unity’nin kendi sağlayıcı politikasıdır ve oyundaki tüm verilerin 90 günde silindiği anlamına gelmez.
+        Diğer oyuncuların geçmişini ve lig sonuçlarını korumak için ortak maç, o maça bağlı davet, performans ve sıralama kayıtları kapatılmış oyuncu kimliğiyle ilişkili kalabilir. Diğer oyuncular eski adın ve avatarın yerine “Eski oyuncu” ifadesini görebilir.
       - >-
-        Saklanan birinci taraf kayıtları sormak, kaldırılmasını istemek veya Unity IAP SDK kapsamındaki verilerin için erişim/silme talebinde bulunmak üzere {email} adresine yaz. Unity’nin geliştirici adına veri işleyen (processor) olduğu durumlarda geliştirici, mevcut kimlik ve işlem bilgilerini kullanarak ilgili talimatı Unity desteğine iletir; ancak Unity sistemlerinde otomatik veya anlık silme taahhüt edilmez. Unity’nin bağımsız veri sorumlusu olarak işlediği veriler için taleplerini Unity’nin gizlilik politikası (https://unity.com/legal/game-player-and-app-user-privacy-policy) üzerinden doğrudan Unity desteğine de iletebilirsin.
+        Aynı satın almanın yeniden teslimini önlemek için mağaza, uygulama, işlem ortamı ve işlem kimliğinden oluşturulan bir özet saklanır. Bu özet oyuncu kimliğini veya e-posta adresini içermez. İade ve işlem doğrulaması için mağaza işlem numarası, ürün, tarih ve iade durumu gibi sınırlı kayıtlar da kalabilir. Bu kayıtların tümü anonim değildir.
+      - >-
+        Hesap silme işlemi tamamlandıktan 24 ay sonra otomatik temizlik süreci, varsa Google Play iade durumundaki oyuncu bağlantısını kaldırır ve kalan hak tanımlama kayıtlarını siler. Bu süre yalnızca bu işlemler için geçerlidir. Mağaza işlem özetleri ve iade kayıtlarının kendileri daha uzun süre saklanabilir.
+      - >-
+        Daha önce giriş yaptığın bir cihazın hesabın silindiğini anlayabilmesi için eski oturum anahtarının tek yönlü özeti en fazla 60 gün geçerli kalır. Bu özetle giriş yapılamaz. Eski bir yedekten hesabın geri gelmesini önlemek için oyuncu kimliğini, silme işleminin kimliğini ve zamanını içeren sınırlı bir silme kaydı tutulur. Bu kaydın otomatik sona erme tarihi yoktur.
+  - title: Yedekler ve teknik günlükler
+    paragraphs:
+      - >-
+        Planlı veritabanı yedeklerini 30 gün sonra temizlemeyi hedefleriz. Elle veya sistem geçişlerinde alınan ve yedek envanterine kaydedilen kopyalar için de aynı hedef geçerlidir. En son doğrulanmış yedek korunur. Yeni bir yedek doğrulanamazsa bu süre uzayabilir. Mevcut yedekler tek tek düzenlenmez. Bir yedek geri yüklendiğinde tamamlanan silme işlemleri yeniden uygulanır.
+      - >-
+        Sunucu ve ağ hata günlükleri boyut sınırına ulaştıkça yenilenir. Eski satırların ne zaman silineceği trafik ve hata yoğunluğuna bağlıdır. Hesap silme işlemi bu günlükleri tek tek temizlemez.
+      - >-
+        Unity, Unity IAP hizmet günlüklerini 30 gün tutar. Satın alma kayıtları hizmeti yürütmek için gerektiği sürece saklanabilir. Örneğin Unity, aynı işlemi tekrar saymamak ve gelir raporu hazırlamak için işlem kimliğini saklar.
+  - title: Bilgi ve silme talepleri
+    paragraphs:
+      - >-
+        Hangi kayıtların saklandığını öğrenmek veya silinmelerini istemek için {email} adresine yazabilirsin. Unity IAP, verilerini geliştirici adına işliyorsa ilgili talebi Unity’ye iletiriz. Unity’nin bağımsız veri sorumlusu olarak işlediği veriler için doğrudan Unity’ye başvurabilirsin. Bu talepler ayrıca değerlendirilir.
+    items:
+      - Unity oyuncu gizlilik politikası (https://unity.com/legal/game-player-and-app-user-privacy-policy)
+      - Unity IAP veri işleme ve saklama bilgileri (https://docs.unity.com/en-us/iap/privacy-and-consent/overview)
+      - Google gizlilik politikası (https://policies.google.com/privacy?hl=tr)
   - title: Çıkış ve misafir hesaplar
     paragraphs:
       - >-
@@ -104,9 +142,9 @@ sections:
   - title: Verileri nasıl ve hangi sebeple işleriz?
     paragraphs:
       - >-
-        Veri sorumlusu Kadir Kasim’dir; başvuruların için {email} adresini kullanabilirsin. Verileri uygulamaya girdiğin bilgilerden, oyun ve hesap işlemlerinden, satın alma sağlayıcılarından ve cihazın sunucuyla kurduğu bağlantılardan elektronik olarak toplarız.
+        Veri sorumlusu Kadir Kasim’dir. Başvuruların için {email} adresini kullanabilirsin. Verileri uygulamaya girdiğin bilgilerden, oyun ve hesap işlemlerinden, satın alma sağlayıcılarından ve cihazın sunucuyla kurduğu bağlantılardan elektronik olarak toplarız.
       - >-
-        Hesap açma, giriş, ilerlemeni saklama, arkadaşlarla oynama ve satın aldığın hakları sunma işlemleri, oyun hizmetinin kurulması ve yerine getirilmesi için gereklidir. Kötüye kullanımı önleme ve hizmet güvenliği için gerekli işlemler meşru menfaat kapsamında; bir uyuşmazlık veya kanuni yükümlülük nedeniyle gerekli kayıtlar ise ilgili hakkın korunması veya yükümlülüğün yerine getirilmesi amacıyla işlenir. Bu amaçlar dışında yeni bir kullanım olursa ayrıca bilgilendiririz.
+        Hesap açma, giriş, ilerlemeni saklama, arkadaşlarla oynama ve satın aldığın hakları sunma işlemleri, oyun hizmetinin kurulması ve yerine getirilmesi için gereklidir. Kötüye kullanımı önleme ve hizmet güvenliği için gerekli işlemler meşru menfaat kapsamında, bir uyuşmazlık veya kanuni yükümlülük nedeniyle gerekli kayıtlar ise ilgili hakkın korunması veya yükümlülüğün yerine getirilmesi amacıyla işlenir. Bu amaçlar dışında yeni bir kullanım olursa ayrıca bilgilendiririz.
       - >-
         Uygulanabilir kuralların izin gerektirdiği reklam takibi, ilgili gizlilik seçimine ve iOS’ta ATT iznine bağlıdır. E-posta adresini vermen reklam takibine ya da pazarlamaya izin verdiğin anlamına gelmez. Reklam iznini reddetmen hesabına erişimini engellemez.
   - title: Kişisel verilerinle ilgili hakların
@@ -114,7 +152,7 @@ sections:
       - >-
         Uygulanabilir mevzuat kapsamında verilerinin işlenip işlenmediğini öğrenmeyi, işlenmişse bilgi istemeyi, işleme amacını ve aktarım yapılan alıcıları öğrenmeyi, yanlış veya eksik bilgilerin düzeltilmesini ve şartları oluştuğunda silinmesini isteyebilirsin. Düzeltme veya silmenin alıcılara bildirilmesini talep edebilir, yalnız otomatik işleme nedeniyle aleyhine oluşan sonuca itiraz edebilir ve hukuka aykırı işleme nedeniyle zararın varsa giderilmesini isteyebilirsin.
       - >-
-        Geçerli olduğu ölçüde işlemeyi kısıtlama, itiraz, veri taşınabilirliği, verdiğin rızayı geri çekme ve yetkili veri koruma makamına şikâyet hakların da bulunur. Rızanı geri çekmen önceki işlemenin geçerliliğini geriye dönük değiştirmez. Taleplerini {email} adresine ilet; hesabını korumak için yalnız gerekli kimlik doğrulamasını isteyebiliriz.
+        Geçerli olduğu ölçüde işlemeyi kısıtlama, itiraz, veri taşınabilirliği, verdiğin rızayı geri çekme ve yetkili veri koruma makamına şikâyet hakların da bulunur. Rızanı geri çekmen önceki işlemenin geçerliliğini geriye dönük değiştirmez. Taleplerini {email} adresine ilet. Hesabını korumak için yalnız gerekli kimlik doğrulamasını isteyebiliriz.
   - title: Çocuklar
     paragraphs:
       - >-

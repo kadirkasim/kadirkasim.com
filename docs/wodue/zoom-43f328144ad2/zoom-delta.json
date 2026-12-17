@@ -1,0 +1,23 @@
+{
+  "baseSHA256": "bf7777875e8aac95f02f142d977b6e25a7e045e698231df7d3e65aa333e1b8fd",
+  "archive": "dist/wodue-web-43f328144ad2.tar.gz",
+  "archiveSHA256": "43f328144ad28982a788fa9c43022ee64dc044aeb6546dbdb3a958a32a1c1f2f",
+  "count": 245,
+  "changeSet": [
+    {
+      "file": "src/sites/wodue/Zoom.module.css",
+      "before": "0a58437b7259e8e2176bf2252d6e03a856f8d8e341563c772dbfdfc979a88dea",
+      "after": "ce370967b6bd859fe6a28d4409da5355bbb8e15ad3ffe9e986a8c7357cfed547"
+    },
+    {
+      "file": "src/sites/wodue/Zoom.tsx",
+      "before": "fd0495ccd8a7994f6308e3a0156433ffc35dbddc4870dca428e6566c167461f3",
+      "after": "ce512fb59309501e62be9274de9376c8a45485477b4bf2abc2237ae7daea49c7"
+    },
+    {
+      "file": "tests/wodue-zoom.cjs",
+      "before": null,
+      "after": "045a42b4fa6fe195cb7d2f3c098dfe9e6e070b9a7cc9c2c3e9dfd7d2a85892f5"
+    }
+  ]
+}

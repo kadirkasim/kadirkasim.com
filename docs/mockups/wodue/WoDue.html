@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>WoDue • Ana sayfa taslakları</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eeedf4;color:#2e293f;font:500 15px/1.5 system-ui,sans-serif}
+header,aside,div,button,figcaption{display:flex;align-items:center}
+header{background:#fffefaeb;position:sticky;top:0;z-index:1;backdrop-filter:blur(18px);border-bottom:1px solid #dad7e7;padding:14px 3%;gap:16px;justify-content:space-between}
+header b{font-size:18px;letter-spacing:-.55px}aside{gap:16px}
+div{gap:2px;padding:4px;background:#eeedf4;border-radius:13px}
+button{font:inherit;font-size:14px;font-weight:620;cursor:pointer;border:0;background:transparent;color:#615976;padding:6px 13px;border-radius:10px}
+button[aria-pressed=true]{background:#fff;color:#5428a3;box-shadow:0 1px 5px #29114021}
+button:focus-visible,a:focus-visible{outline:3px solid #8448ee}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin:0 auto 40px;width:94%;max-width:810px}
+main[data-size="masaustu"]{max-width:2910px}
+main[data-which="A"], main[data-which="B"]{grid-template-columns:minmax(0,1fr);max-width:390px}
+main[data-size="masaustu"]:not([data-which="AB"]){max-width:1440px}
+main[data-which="A"] figure+figure,main[data-which="B"] figure:first-child{display:none}
+figure{margin:0}figcaption{margin:22px 0 15px;gap:11px;font-size:17px;font-weight:680;letter-spacing:-.35px}
+figcaption b{display:grid;place-items:center;border-radius:9px;background:#6935cd;color:#fff;width:30px;height:30px;font-size:15px}
+figure+figure b{background:#20133e;color:#ccff74}
+a,img{display:block;width:100%;border-radius:16px}img{box-shadow:0 8px 29px #37274814}
+@media(max-width:940px){header{flex-wrap:wrap;gap:6px;justify-content:center}header b{display:none}main{gap:14px;padding:0 3px}}
+@media(max-width:590px){button{font-size:12px;padding:4px 6px}aside{gap:5px;flex-wrap:wrap;justify-content:center}div{padding:3px}main{gap:9px}figcaption{font-size:12px;gap:5px;margin:14px 0 10px}figcaption b{width:22px;height:22px;font-size:12px;border-radius:6px}img{border-radius:9px}}
+</style>
+<header><b>WoDue · Ana sayfa taslakları</b>
+<aside>
+<div role="group" aria-label="Tasarım" data-key="which"><button value="AB">Yan yana</button><button value="A">A</button><button value="B">B</button></div>
+<div role="group" aria-label="Ekran" data-key="size"><button value="mobil">Mobil</button><button value="masaustu">Masaüstü</button></div>
+<div role="group" aria-label="Dil" data-key="lang"><button value="tr">TR</button><button value="en">EN</button></div>
+</aside>
+</header>
+<main data-size="mobil" data-which="AB" data-lang="tr">
+<figure><figcaption><b>A</b> WoDue Dünyası</figcaption><a target="_blank" rel="noopener"><img alt="A tasarımını tam boy aç"></a></figure>
+<figure><figcaption><b>B</b> Kelime Düellosu</figcaption><a target="_blank" rel="noopener"><img alt="B tasarımını tam boy aç"></a></figure>
+</main>
+<script>
+const state=document.querySelector('main').dataset
+const buttons=document.querySelectorAll('button')
+function refresh(){
+  buttons.forEach(b=>b.setAttribute('aria-pressed',b.value===state[b.parentElement.dataset.key]))
+  document.querySelectorAll('a').forEach((a,i)=>{
+    const file=(i?'B':'A')+(state.lang==='en'?'-EN':'')+'-'+state.size+'.png'
+    a.href=file
+    a.firstChild.src=file
+  })
+}
+buttons.forEach(b=>b.onclick=()=>{
+  state[b.parentElement.dataset.key]=b.value
+  refresh()
+  window.scrollTo(0,0)
+})
+refresh()
+</script></html>

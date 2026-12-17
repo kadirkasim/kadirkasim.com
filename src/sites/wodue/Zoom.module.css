@@ -1,0 +1,70 @@
+.zoom {
+  position: relative;
+  display: block;
+  width: 100%;
+  background: transparent;
+  color: #fff;
+}
+.zoom:disabled {
+  cursor: default;
+}
+.zoom:enabled {
+  cursor: zoom-in;
+}
+.zoom > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.zoom > svg {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  padding: 4px;
+  width: 27px;
+  height: 27px;
+  color: white;
+  background: #361964d9;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px #2b19432e;
+  pointer-events: none;
+}
+.panel {
+  margin: auto;
+  position: fixed;
+  inset: 0;
+  border: 0;
+  background: none;
+  max-width: 96vw;
+  max-height: 97dvh;
+}
+.panel::backdrop {
+  background: #1a0b38ce;
+  backdrop-filter: blur(5px);
+}
+.panel img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(96dvh - 53px);
+  margin: auto;
+  border-radius: 18px;
+}
+.panel form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 6px;
+}
+.panel button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #2b1943;
+  cursor: pointer;
+}
+body:has(.panel[open]) {
+  overflow: hidden;
+}

@@ -1,36 +1,40 @@
 ---
 title: WoDue
 metaDescription: >-
-  WoDue destek: e-posta kodu, hesap geçişi, satın almalar, maç sonuçları, bildirimler ve hesap silme.
+  WoDue için giriş kodu, cihaz değişikliği, Kelime Defteri, satın almalar, maç sonuçları ve hesap silme konularında yardım al.
 lead: >-
-  {email} adresine yaz. Cihaz modelini, iOS sürümünü, WoDue sürümünü ve ne olduğunu kısaca belirt. Ekran görüntüsü yardımcı olur; göndermeden önce üzerindeki kişisel bilgileri gizle.
+  Yardım için {email} adresine yaz. Cihaz modelini, işletim sistemi ve WoDue sürümünü, sorunun ne zaman ve nasıl ortaya çıktığını belirt. Ekran görüntüsü ekleyeceksen kişisel bilgilerini gizle.
 notice: >-
-  E-posta doğrulama kodunu, bir parolayı veya ödeme kartı bilgilerini asla istemeyiz. Bunları kimseye gönderme.
+  Doğrulama kodunu, parolanı veya ödeme kartı bilgilerini gönderme. Destek için bunları istemeyiz.
 sections:
   - title: E-posta kodu gelmiyor
     paragraphs:
       - >-
-        Spam veya gereksiz klasörüne bak ve adresin doğru yazıldığından emin ol. Biraz bekle, sonra oyunda Yeniden gönder’e dokun. Yine gelmezse aynı adresten bize yaz.
-  - title: Hesap geçişi ve ilerleme
+        Adresini kontrol et ve gereksiz posta klasörüne bak. Ekrandaki bekleme süresi dolduğunda “Yeniden kod gönder” seçeneğine dokun. Kod hâlâ gelmiyorsa aynı e-posta adresinden bize yaz.
+  - title: Cihaz değişikliği ve ilerleme
     paragraphs:
       - >-
-        İlerlemen sunucuda hesabınla birlikte tutulur. Yeni bir cihazda geri almak için bağladığın e-posta adresiyle giriş yap. Misafir hesaptan önceden bağlanmış bir hesaba geçtiğinde misafir ilerlemesi o hesapla birleştirilmez. Hiç bağlanmamış bir misafir hesap, uygulama silindikten sonra geri getirilemeyebilir.
+        Başka bir cihazda sunucudaki hesabına erişmek için oyuna bağladığın e-posta adresiyle giriş yap. Misafir hesabının ilerlemesi, geçiş yaptığın başka bir hesapla birleştirilmez. E-posta bağlamadan uygulamayı silersen veya cihaz değiştirirsen misafir hesabına erişimini kaybedebilirsin.
+      - >-
+        Kelime Defteri, Harf Avı, Son Hamle ve Maraton Antrenmanı kayıtların cihazındaki profile aittir. Aynı e-postayla giriş yapmak bu kayıtları yeni cihaza taşımaz.
   - title: Mağaza ve satın almalar
     paragraphs:
       - >-
-        Satın almalar WoDue hesabına bağlıdır; aynı hesapta oturum açtığından emin ol. Kalıcı satın almalar için oyundaki Satın alımları geri yükle seçeneğini kullan. Daha önce kullandığın bonuslar geri yükleme ile geri verilmez. Ödediğin bir şey görünmüyorsa satın alma tarihini ve ürün adını yazarak bize ulaş. Sorunu çözmek için tekrar satın alma.
+        Satın alma sırasında kullandığın WoDue hesabında olduğundan emin ol. Kalıcı satın almalar için oyunda “Satın alımları geri yükle” seçeneğini kullan. Daha önce kullandığın bonuslar geri yüklenmez.
+      - >-
+        Ödemesini yaptığın bir ürün görünmüyorsa tekrar satın alma. Ürünün adını ve satın alma tarihini bize ilet.
   - title: Maç sonuçları ve bağlantı
     paragraphs:
       - >-
-        Sanal rakip Nova’ya karşı internet olmadan oynayabilirsin. Gerçek bir oyuncuya veya arkadaşına karşı yeni maç başlatmak için bağlantı gerekir. Başlamış bir maçta bağlantın koparsa maçı yine bitirebilirsin; sonuç bağlantı geldiğinde sunucuya gönderilir ve güncellenir.
+        Nova’ya karşı çevrimdışı oynayabilirsin. Çevrimdışı düellolar ve Maraton Antrenmanı haftalık sıralamayı etkilemez. Canlı Düello ve Maraton Turnuvası için internet bağlantısı gerekir.
       - >-
-        Bir sonuç yanlış görünüyorsa önce bağlantını kontrol et, sonra sonucu yeniden aç. Sorun sürerse yaklaşık saati ve rakibin görünen adını yazarak bize ulaş.
-  - title: Bildirimler
+        Bir sonuç eksik görünüyorsa bağlantını kontrol et ve sonuç ekranını yeniden aç. Sorun sürerse oyun modunu, yaklaşık zamanı ve varsa rakibinin görünen adını bize yaz.
+  - title: Bildirimler ve reklam tercihleri
     paragraphs:
       - >-
-        WoDue bildirimlerini cihazının Ayarlar › Bildirimler › WoDue bölümünden açıp kapatabilirsin.
-  - title: Hesabı silme
+        iPhone veya iPad’de Ayarlar › Bildirimler › WoDue bölümünden bildirimleri yönetebilirsin. Oyun içindeki Ayarlar menüsünde Reklam tercihleri seçeneği görünüyorsa seçimlerini buradan değiştirebilirsin. Apple’ın takip izni iOS ayarlarından ayrıca yönetilir.
+  - title: Hesabını silme
     paragraphs:
       - >-
-        Oyunda Profil › Hesabım › Hesabı sil yolunu izle. Silme geri alınamaz. Gizlilik politikası neyin kaldırıldığını ve neyin kalabileceğini açıklar.
+        Oyunda Profil › Hesabım › Hesabı sil yolunu izle. Hesabım ekranını Ayarlar’dan da açabilirsin. Önce “Devam”, ardından “Hesabımı sil” düğmesine dokun. Bu işlem geri alınamaz. Hesabına erişemiyorsan destek adresine yaz. Silme talebini işleme almadan önce hesabın sana ait olduğunu doğrulamamız gerekir.
 ---

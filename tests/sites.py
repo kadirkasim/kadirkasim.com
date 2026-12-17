@@ -44,6 +44,13 @@ for host,slug,other,extra,appid in [(wd,"wodue","solitaire-friends","/delete-acc
                                     (sf,"solitaire-friends","wodue","/terms","6754052336")]:
     origin="https://"+host
     paths=["/","/privacy","/support",extra]
+    if host==wd:
+        paths.append("/dictionary")
+        get(wd,"/dictionary",method="HEAD")
+        get(wd,"/dictionary",404,post="{}")
+        get(wd,"/sozluk",404)
+        get(hq,"/dictionary",404)
+        get(sf,"/dictionary",404)
     for path in paths:
         for lang in ("en","tr"):
             r,b=get(host,path+"?lang="+lang,headers={"Cookie":"locale="+("en" if lang=="tr" else "tr")})
@@ -62,7 +69,10 @@ for host,slug,other,extra,appid in [(wd,"wodue","solitaire-friends","/delete-acc
             if path=="/delete-account" and lang=="tr": assert "Profil › Hesabım › Hesabı sil" in s
     assert b'<html lang="tr"' in get(host,"/",headers={"Accept-Language":"tr-TR"})[1]
     assert b'<html lang="tr"' in get(host,"/",headers={"Cookie":"session=test; locale=tr"})[1]
-    assert b'<html lang="en"' in get(host,"/")[1]
+    default_lang = "tr" if host == wd else "en"
+    assert f'<html lang="{default_lang}"'.encode() in get(host,"/")[1]
+    if host == wd:
+        assert b'<html lang="en"' in get(host,"/",headers={"Cookie":"locale=en","Accept-Language":"tr-TR"})[1]
     assert origin.encode() in get(host,"/robots.txt")[1] and b"Disallow: /" in get(host,"/robots.txt")[1]
     links = {n.text.rstrip("/") for n in ET.fromstring(get(host,"/sitemap.xml")[1]).findall("{*}url/{*}loc")}
     assert links=={(origin+p).rstrip("/") for p in paths},links

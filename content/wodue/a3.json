@@ -1,0 +1,94 @@
+{
+  "title": "WoDue · Five Turkish word games",
+  "meta": "Start with Duel or Word Marathon. Try all five Turkish word games in your browser, including Daily Word, Letter Hunt and Last Move.",
+  "live": "5 Turkish word games in one app",
+  "headline": "Your word,",
+  "accent": "your move!",
+  "description": "Race a friend in four sets, build a streak in Word Marathon or solve a fresh puzzle every day.",
+  "mainAction": "Explore all 5 games",
+  "download": "Get app",
+  "badge": "Download on the App Store",
+  "scene": "W and D greet each other overlooking the Bosphorus and Galata Tower in Istanbul.",
+  "dictionary": "Dictionary",
+  "nav": [
+    "Games",
+    "How to play",
+    "Leagues",
+    "FAQ"
+  ],
+  "menu": "Menu",
+  "navigation": "Main navigation",
+  "language": "Language",
+  "goTop": "Back to top",
+  "home": "WoDue home",
+  "zoom": "Enlarge",
+  "close": "Close",
+  "league": {
+    "title": "Duel points,",
+    "accent": "Marathon streaks.",
+    "reset": "Each week starts on Monday at midnight, Türkiye time.",
+    "duel": "Duel League",
+    "marathon": "Word Marathon",
+    "points": "Your points add up across all online Classic Duels you finish that week once the server verifies them. Online matches against Nova count too.",
+    "exceptions": "“Best 3” is for comparison only. Friend matches, tutorials, abandoned matches and offline games don’t count.",
+    "streak": "Your longest unbroken Tournament streak of the week determines your rank. Miss a word and you start a new streak.",
+    "practice": "Play at your own pace in Practice. Your practice streaks won’t change your tournament rank.",
+    "rewards": "Weekly rewards",
+    "places": [
+      [
+        "Top 3",
+        "A medal and two different boosters"
+      ],
+      [
+        "Places 4–20",
+        "One booster"
+      ],
+      [
+        "Other ranked players",
+        "A participation star"
+      ]
+    ],
+    "tie": "Equal scores or streaks earn the same reward.",
+    "profile": "Check your profile for medals from both competitions, stars, badges, your winning streak, stats and match history.",
+    "image": "Example profile showing weekly medals",
+    "caption": "Sample screen with illustrative names and rankings."
+  },
+  "faqTitle": "Common",
+  "faqAccent": "questions",
+  "supportAction": "Open support",
+  "faq": [
+    [
+      "What language is the game in?",
+      "The words and keyboard are Turkish. TR / EN only changes the language of this website."
+    ],
+    [
+      "How do I play with a friend?",
+      "Send a friend request first, then invite your friend to a Live Duel once they accept. In Last Move, you can also compare scores at different times."
+    ],
+    [
+      "Who is Nova?",
+      "In Classic Duel you compete against another player’s recorded performance. Nova is your virtual opponent when no suitable recording is available."
+    ],
+    [
+      "What can I play offline?",
+      "Duel against Nova, Marathon Practice, Letter Hunt and Last Move all work offline. Live matches and tournament rankings need an internet connection."
+    ],
+    [
+      "How do I learn to play?",
+      "Replay the interactive tutorial from Settings. That’s also where you can turn on color-blind mode and reduce motion."
+    ],
+    [
+      "Do I need an account?",
+      "Start as a guest and optionally link your email to access the account on another device. The Word Notebook belongs to the profile on this device."
+    ],
+    [
+      "Is WoDue free?",
+      "WoDue is free to download, and collecting daily gifts on consecutive days earns you more boosters in the shop. The game has ads and optional purchases, including Ad-Free + Bonus, which still lets you choose to watch rewarded videos."
+    ]
+  ],
+  "ending": "Which game will",
+  "endingAccent": "you try first?",
+  "device": "Free to download on iPhone and iPad.",
+  "pause": "Pause motion",
+  "resume": "Resume motion"
+}

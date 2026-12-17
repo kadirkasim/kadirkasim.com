@@ -1,28 +1,36 @@
 ---
 {
-  "title": "WoDue hesabını silme talebi",
-  "metaDescription": "WoDue hesabınızı oyun içinden silin veya uygulamayı açmadan destek üzerinden silme talebi iletin.",
-  "lead": "Oyunu açmadan silme talebi iletmek için {email} adresine “WoDue hesap silme talebi” başlığıyla yazın. Mümkünse WoDue hesabınıza bağlı e-posta adresinden başvurun. Silmeden önce hesabın size ait olduğunu doğrulamamız gerekir.",
-  "notice": "Şifrenizi, tek kullanımlık giriş kodunuzu veya ödeme kartı bilgilerinizi göndermeyin. E-posta göndermek hesabı otomatik olarak silmez.",
+  "title": "WoDue hesabını silme",
+  "metaDescription": "WoDue hesabını oyun içinden nasıl sileceğini, hesabına erişemediğinde nasıl yardım alacağını ve hangi kayıtların saklanabildiğini öğren.",
+  "lead": "Oyunda Profil › Hesabım › Hesabı sil yolunu izle. Hesabım ekranını Ayarlar’dan da açabilirsin. Önce “Devam”, ardından “Hesabımı sil” düğmesine dokun. Bu işlem geri alınamaz. Misafir hesabını da aynı adımlarla silebilirsin.",
+  "notice": "Uygulamayı kaldırmak veya oturumu kapatmak hesabını silmez.",
   "sections": [
     {
-      "title": "Oyun içinden silme",
+      "title": "Hesabına erişemiyorsan",
       "paragraphs": [
-        "Profil › Hesabım › Hesabı sil yolunu açın ve onay adımlarını izleyin. Hesap silme işlemi geri alınamaz."
+        "Oyunu açamıyorsan {email} adresine “WoDue hesap silme talebi” başlığıyla yaz. Mümkünse hesabına bağlı e-posta adresinden başvur. E-posta göndermek hesabı otomatik olarak silmez. Önce hesabın sana ait olduğunu doğrulamamız gerekir.",
+        "E-posta bağlamadığın misafir hesabına erişimini kaybettiysen görünen ad veya arkadaş kodu tek başına yeterli olmaz. Sahipliği doğrulayamazsak hesabı silemeyiz. Doğrulama kodu, parola veya ödeme kartı bilgisi gönderme."
       ]
     },
     {
-      "title": "Misafir hesaplar",
+      "title": "Silme işlemi sırasında",
       "paragraphs": [
-        "E-postası bağlı olmayan misafir hesabınızın oturumunu kaybettiyseniz, sahiplik doğrulanamadığı sürece destek hesabı silmez. Görünen ad veya arkadaş kodu tek başına yeterli değildir. Oyun oturumunuz açıksa hesabınızı oyun ayarlarından silebilirsiniz."
+        "İşlem sürerken hesaba erişim kısıtlanır. Silme güvenli şekilde tamamlanamazsa talep beklemede kalır ve işlem yeniden denenir."
       ]
     },
     {
-      "title": "Veriler ve saklanan kayıtlar",
+      "title": "Hangi veriler silinir?",
       "paragraphs": [
-        "Silme tamamlandığında e-posta bağlantısı, kurtarma bilgileri, oturumlar, arkadaşlıklar, davetler, bildirim anahtarları, görünen ad, avatar ve arkadaş kodu kaldırılır; kişisel maç geçmişi silinir. Ortak maç ve lig sonuçları diğer oyunculara Eski oyuncu adıyla görünebilir.",
-        "Mevcut sistem satın alma, iade ve hak bakiyesi kayıtlarının bir bölümünü kapalı oyuncu kimliğine bağlı tutar; bu kayıtlar için henüz otomatik son silme tarihi uygulanmamaktadır. Bu kayıtlar anonim değildir. Planlı yedeklerde 30 günlük temizlik hedefi vardır; doğrulanmış yeni yedek yoksa süre uzayabilir. Elle alınan ve yayın öncesi yedekler ayrı yönetilir. Ayrıntılar gizlilik politikasındadır.",
-        "Silme güvenli biçimde bitmezse işlem beklemede kalır; tamamlanmış sayılmaz. E-posta başvurunuzda tutulan kayıtlar hakkında ayrıca bilgi isteyebilirsiniz."
+        "Silme tamamlandığında hesabına bağlı e-posta adresi, kurtarma bilgileri, oturumlar, arkadaşlıklar, açık davetler, bildirim anahtarları, görünen ad, avatar ve arkadaş kodu kaldırılır. Açık maçlar kapanır. Kişisel maç geçmişin, günlük sonuçların, Maraton tahtaların ve hesabına bağlı satın alma, bakiye ve yardımcı kullanım ayrıntıların silinir.",
+        "Oyun silmeyi doğruladığında ilgili profilin bu cihazdaki kayıtlarını da temizler. Çevrimdışı olan başka bir cihazdaki kayıtlar hemen temizlenmeyebilir."
+      ]
+    },
+    {
+      "title": "Hangi kayıtlar kalabilir?",
+      "paragraphs": [
+        "Ortak maç ve lig sonuçları diğer oyuncuların geçmişinde “Eski oyuncu” adıyla görünebilir. Aynı satın almanın yeniden teslimini önleyen işlem özeti, sınırlı iade kayıtları ve yedekten geri dönüşte hesabın yeniden açılmasını önleyen silme kaydı saklanabilir. Silme kaydının otomatik sona erme tarihi yoktur.",
+        "Hesap silme işlemi tamamlandıktan 24 ay sonra otomatik temizlik süreci varsa Google Play iade durumundaki oyuncu bağlantısını kaldırır ve kalan hak tanımlama kayıtlarını siler. Diğer kayıtların saklama süresi farklı olabilir.",
+        "Planlı yedekler için temizlik hedefi 30 gündür. Elle veya sistem geçişlerinde alınan ve envantere kaydedilen yedeklerde de aynı hedef geçerlidir. En son doğrulanmış yedek korunduğu için bu süre uzayabilir. Ayrıntılar için gizlilik politikasına bakabilir veya bize yazabilirsin."
       ]
     }
   ]
