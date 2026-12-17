@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="assets/icon.png">
+<title>Solitaire Friends V3 · Taslaklar</title>
+<style>
+@font-face{font-family:Nunito;src:url(assets/nunito.ttf);font-weight:200 1000}
+*{box-sizing:border-box}
+body{background:#f0f1f7;color:#181b43;margin:0;font:750 16px Nunito,sans-serif}
+main{max-width:1340px;padding:24px 44px 40px;margin:auto}
+header,.choose,.options,a,section,button{display:flex;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid #d6d7e3;padding-bottom:16px;gap:12px;flex-wrap:wrap}
+h1{font-size:23px;font-weight:900;letter-spacing:-.04em;margin:0;display:flex;align-items:center;gap:10px}
+h1 img{width:46px;border-radius:12px}
+.choose{gap:16px}
+.options{background:#dee0ed;padding:4px;border-radius:32px}
+button,a{color:inherit;font:inherit;cursor:pointer;text-decoration:none}
+button{padding:8px 15px;border:0;background:none;border-radius:36px;font-size:14px;font-weight:850}
+button[aria-pressed=true]{color:white;background:#21244b}
+button:hover,a:hover{color:#545aee}
+a:hover span{text-decoration:underline}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+article{min-width:0}
+a{gap:11px;padding:20px 0 14px;font-weight:900;font-size:20px;letter-spacing:-.02em}
+b{color:#4c4ed8;font-size:15px;background:#e1e2ff;border-radius:8px;padding:4px 9px}
+a svg{margin-left:auto;width:22px;stroke:#6d7093}
+.frame{width:100%;border-radius:22px;box-shadow:0 12px 30px #12163815,0 0 0 1px #21215a12;overflow:hidden;position:relative;aspect-ratio:390/844;background:#fff}
+iframe{border:0;display:block;transform-origin:0 0;position:absolute;inset:0}
+section.wide{grid-template-columns:1fr}
+.wide .frame{aspect-ratio:1280/900}
+@media(max-width:900px){main{padding:18px}section{gap:14px}a{font-size:16px;gap:5px}.choose{gap:8px}button{padding:9px 11px}h1{font-size:20px}}
+@media(max-width:740px){section{grid-template-columns:1fr;max-width:420px;margin:auto}section.wide{max-width:none}header{justify-content:center}a{font-size:20px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1><img src="assets/icon.png" alt="">Solitaire Friends V3</h1>
+<div class="choose">
+<div class="options"><button data-view="mobile">Mobil</button><button data-view="desktop">Masaüstü</button></div>
+<div class="options"><button data-lang="tr">TR</button><button data-lang="en">EN</button></div>
+</div>
+</header>
+<section></section>
+</main>
+<script>
+const wall=document.querySelector('section')
+const params=new URLSearchParams(location.search)
+let desktop=params.get('view')==='desktop',en=params.get('lang')==='en'
+function render(){
+ const titles=en?['Starry night','Card buddies','Game modes']:['Yıldızlı gece','Kart arkadaşları','Oyun modları']
+ document.documentElement.lang=en?'en':'tr'
+ document.title='Solitaire Friends V3 · '+(en?'Concepts':'Taslaklar')
+ for(const b of document.querySelectorAll('button')){
+   const {lang,view}=b.dataset
+   b.setAttribute('aria-pressed',lang ? lang===(en?'en':'tr') : view===(desktop?'desktop':'mobile'))
+   if(view) b.textContent=view==='mobile'?(en?'Mobile':'Mobil'):(en?'Desktop':'Masaüstü')
+ }
+ wall.classList.toggle('wide',desktop)
+ wall.innerHTML=titles.map((title,i)=>{
+   const url='home.html?b='+(i+1)+'&lang='+(en?'en':'tr')
+   return '<article><a target="_blank" rel="noopener" href="'+url+'"><b>B'+(i+1)+'</b><span>'+title+'</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke-width="2" d="M5 19 19 5M5 5h14v14"/></svg></a><div class="frame"><iframe title="'+title+'" src="'+url+'" width="'+(desktop?1280:390)+'" height="'+(desktop?900:844)+'"></iframe></div></article>'
+ }).join('')
+ size()
+}
+function size(){document.querySelectorAll('iframe').forEach(f=>f.style.transform='scale('+f.parentNode.getBoundingClientRect().width/f.width+')')}
+window.addEventListener('resize',size)
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+ if(b.dataset.lang) en=b.dataset.lang==='en'
+ else desktop=b.dataset.view==='desktop'
+ render()
+})
+render()
+</script>
+</body>
+</html>

@@ -57,8 +57,8 @@ for host,slug,other,extra,appid in [(wd,"wodue","solitaire-friends","/delete-acc
             assert 'data-game="'+slug+'"' in s
             if path=="/":
                 assert appid in s and 'VideoGame' in s and 'href="'+extra+'"' in s
-            if host==sf and path in ("/privacy","/terms"):
-                assert "iOS 2.2" in s and "support@kadirkasim.com" in s
+            if host==sf and path in ("/privacy","/terms","/support"):
+                assert "iOS 3.0" in s and "iOS 2.2" not in s and "support@kadirkasim.com" in s
             if path=="/delete-account" and lang=="tr": assert "Profil › Hesabım › Hesabı sil" in s
     assert b'<html lang="tr"' in get(host,"/",headers={"Accept-Language":"tr-TR"})[1]
     assert b'<html lang="tr"' in get(host,"/",headers={"Cookie":"session=test; locale=tr"})[1]

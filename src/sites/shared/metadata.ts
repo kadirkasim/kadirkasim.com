@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getLocale } from "@/lib/locale";
-import { getProduct } from "@/lib/content";
+import { copy as solitaireCopy } from "../solitaire-friends/copy";
 import { getWoDue, type WoDuePage } from "@/lib/wodue";
 import { products, publicOrigin, type Product } from "../registry";
 import { labels } from "./labels";
@@ -14,7 +14,7 @@ export async function gameMeta(site: Product, path: string, index: boolean): Pro
   const description =
     site === "wodue"
       ? getWoDue((path.slice(1) || "landing") as WoDuePage, locale).metaDescription
-      : getProduct(site, locale).description;
+      : solitaireCopy(locale).meta[path];
   const images = [{ url: origin + "/opengraph-image", width: 1200, height: 630, alt: name }];
   return {
     title: { absolute: title },

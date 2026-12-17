@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="#8cbdff">
+<g transform="translate(20 20) rotate(-18)">
+<path d="M0 10C-23-4-8-15 0-7 8-15 23-4 0 10Z"/></g>
+<path d="M91 31 82 20 91 9 100 20Z"/>
+<g transform="translate(20 91) rotate(-18)">
+<circle cx="0" cy="-5" r="6"/><circle cx="-5" cy="2" r="6"/><circle cx="5" cy="2" r="6"/><path d="M0 1l-4 10h8z"/></g>
+<g transform="translate(91 91) rotate(16)"><path d="M0-12C-20 4-8 11-1 6l-3 5h8l-3-5C8 11 20 4 0-12Z"/></g>
+<path d="M55 50l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/>
+</svg>
